@@ -17,7 +17,6 @@ Esféricas
 ```
 
 ### Punto genérico   
-```octave
-  p⃗  
-  = x · x̂ + y · ŷ + z · ẑ
-```
+
+####   p⃗  
+####   = x · x̂ + y · ŷ + z · ẑ
