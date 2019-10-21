@@ -1,7 +1,7 @@
 # Vector Calculus
 # Vector
 
-## v⃗ =  v𝓍 x̂  + v𝓎 ŷ + v𝓏 ẑ
+## 𝓿⃗ =  v𝓍 x̂  + v𝓎 ŷ + v𝓏 ẑ
 
  ← ↑ → ↓ ⊗ ⊙
 
@@ -12,7 +12,7 @@
 
 
 # Vector Field
-## V⃗ (𝓍,𝓎,𝓏) =  v𝓍(𝓍,𝓎,𝓏) x̂  + v𝓎(𝓍,𝓎,𝓏) ŷ + v𝓏(𝓍,𝓎,𝓏) ẑ
+## 𝓥⃗ (𝓍,𝓎,𝓏) =  v𝓍(𝓍,𝓎,𝓏) x̂  + v𝓎(𝓍,𝓎,𝓏) ŷ + v𝓏(𝓍,𝓎,𝓏) ẑ
 ⇶⇶⇶⇶⇶⇶⇶⇶⇶
 ⬱⬱⬱⬱⬱
 
@@ -30,17 +30,47 @@ U    \_____/
 
 
 # Divergence of Vector Field
-## ∇⋅V⃗ = ∂v𝓍/∂𝓍 + ∂v𝓎/∂𝓎 + ∂v𝓏/∂𝓏
-#### ☀ Fuente de campo : +   ⥈
-#### ☀ Sumidero de campo : -   →⬥←
-#### ☀ Campo conservativo : 0   ⬱⬱
+## ∇⋅𝓥⃗ = ∂v𝓍/∂𝓍 + ∂v𝓎/∂𝓎 + ∂v𝓏/∂𝓏
+☀ Fuente de campo : +   ⥈
+
+☀ Sumidero de campo : -   →⬥←
+
+☀ Campo  : 0   ⬱⬱
+
+##  Tm of Divergence
+### ∰𝓋 ∇⋅𝓥⃗ 𝒹𝓋 = ∯ 𝛛𝓋 𝓥⃗ ⋅ 𝒹𝓐⃗
+𝓥⃗
 
 
 
-⟲⟳ ⤽ ⤼
-⨯ ∇ 
-⥅
-⥴
-⌳
-⬢
-⬤
+
+
+# Curl of Vector Field
+## ∇ ⨯ 𝓥⃗ = 
+```oracle
+| x̂     ŷ      ẑ    |
+| ∂/∂𝓍  ∂/∂𝓎   ∂/∂𝓏 |
+| v𝓍    v𝓎      v𝓏  |
+
+```
+⬢ Fuente de rotación : 
+  ⊙ = ⤽⟲  
+  ⊗ = ⤼⟳ 
+
+⬢ Campo conservative : 0   ⬱⬱
+ ∇ ⨯ 𝓥⃗ ⇒ 𝓥⃗ = -∇U
+
+##  Tm of Curl
+### ∯𝓈 ∇⨯𝓥⃗ ⋅ 𝒹𝒮 =  ∮𝛛𝓈 𝓥⃗ ⋅ 𝒹𝓛
+
+#  Identities
+### ∇ ⨯ ∇U =  0
+### ∇(∇⨯𝓥⃗)=  0
+
+#  Laplacian
+### ∇²U 
+### ∇⋅∇U
+## ∇²U = ∂²v𝓍/∂𝓍² + ∂²v𝓎/∂𝓎² + ∂²v𝓏/∂𝓏²
+
+### ∇²𝓥⃗ = ∇(∇⋅𝓥⃗) - ∇⨯∇⨯𝓥⃗
+### ∇⋅∇⨯𝓥⃗)=  0
