@@ -1,11 +1,11 @@
-# Sistemas de coordenadas
+# 𝔰𝔦𝔰𝔱𝔢𝔪𝔞𝔰 𝔡𝔢 𝔠𝔬𝔬𝔯𝔡𝔢𝔫𝔞𝔡𝔞𝔰
 
 Dependiendo de la geometría del problema se utilizará uno de los siguientes sistemas de coordenadas:
 
 
 ## Cartesianas ⟀
 
-### (x, y, z)
+### (𝓍, 𝓎, 𝓏)
 ```matlab
  x =
      ρ · cos(φ)
@@ -46,9 +46,9 @@ r =
 
 ####   𝑑𝓁⃗  
 ```matlab
-   = 𝑑x · x̂ + 𝑑y · ŷ + 𝑑z · ẑ = (𝑑x,𝑑y,𝑑z)
-   = (𝑑ρ, ρ·𝑑φ, 𝑑z)
-   = (𝑑r, r·𝑑θ, r·sin(θ)·𝑑φ)
+   = 𝑑x · x̂ + 𝑑y · ŷ + 𝑑z · ẑ = (𝑑x,𝑑y,𝑑z)⟀
+   = (𝑑ρ, ρ·𝑑φ, 𝑑z)⌱
+   = (𝑑r, r·𝑑θ, r·sin(θ)·𝑑φ )⌮
 ```
 ### Diferencial de volumen  
 #### dv 
@@ -56,4 +56,30 @@ r =
    =  𝑑x𝑑y𝑑z
    =  ρ·𝑑ρ𝑑φ𝑑z
    =  r·r·sin(θ)·𝑑r𝑑θ𝑑φ
+```
+
+# Cambio de coordenadas
+```matlab
+(v𝓍, v𝓎, v𝓏) = ...
+   [  cos(φ), -sen(φ), 0;...
+      sen(φ),  cos(φ), 0;...
+      0,       0,      1] * (vρ, vφ, vz);
+
+
+(vρ, vφ, vz) = ...
+   [  cos(φ), sen(φ), 0;...
+     -sen(φ), cos(φ), 0;...
+      0,      0,      1] * (v𝓍, v𝓎, v𝓏)
+
+
+(vρ, vφ, vz) = ...
+   [  sen(θ), cos(θ), 0;...
+      0,      0,      1;...
+      cos(θ),-sen(θ), 0] * (vr, vθ, vφ)
+
+
+(vρ, vφ, vz) = ...
+   [  sen(θ), 0,  cos(θ);...
+      cos(θ), 0, -sen(θ);...
+      0,      1,      0] * (vr, vθ, vφ)
 ```
