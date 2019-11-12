@@ -2,7 +2,9 @@
 
 ####   Carga  
 `𝕢`  
-`ⅇ=1.6 E–19 [C]`  
+`ⅇ= -1.6 E–19 [C]` 
+
+[Coulomb] = [C]
 
 ####   Densidad de Carga
 dq = ρ<sub>v</sub> dv
