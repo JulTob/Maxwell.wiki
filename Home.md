@@ -1,9 +1,10 @@
 # Campos Electromagnéticos
 
 ####   Carga  
-`𝕢`  
-`ⅇ= -1.6 E–19 [C]` 
-
+```math
+𝕢  
+ⅇ⁻ = -1.6 E–19 [C]
+```
 [Coulomb] = [C]
 
 ####   Densidad de Carga
