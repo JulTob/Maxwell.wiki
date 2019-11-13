@@ -76,7 +76,7 @@
 ### Gradient of Scalar Field
 ```math
  ∇U = (∂U/∂𝓍,∂U/∂𝓎,∂U/∂𝓏)
-```
+
 U    \_____/
 ∇U   →    ←
 ```
