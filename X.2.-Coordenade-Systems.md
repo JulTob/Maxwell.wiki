@@ -38,10 +38,10 @@ Dependiendo de la geometría del problema se utilizará uno de los siguientes si
  (ρ, φ, 𝑧)
 
  ρ = 
-     |(𝐱,𝐲)|
+     |(𝐱,𝐲)| = √(𝐱²+𝐲²)
      𝑟·senθ
  φ =
-     𝐱 ∡ 𝐲
+     𝐱 ∡ 𝐲 = arctg(𝐲/𝐱)
  𝑧 = 𝐳
 
 ρ : ℝ
@@ -67,11 +67,11 @@ x⦝y
 (𝑟, θ, φ)
 
 𝑟 = 
-     |(𝐱,𝐲,𝐳)|
+     |(𝐱,𝐲,𝐳)| = √(𝐱²+𝐲²+𝐳²)
 φ =
-     𝐱 ∡ 𝐲
+     𝐱 ∡ 𝐲 = arctg(𝐲/𝐱)
 θ =
-     𝐳 ∡ ρ
+     𝐳 ∡ ρ = arcos(𝑧/𝑟)
 
 𝑟 : ℝ
 θ : 0..π
