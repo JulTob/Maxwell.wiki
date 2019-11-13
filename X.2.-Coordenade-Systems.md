@@ -3,7 +3,7 @@
 Dependiendo de la geometría del problema se utilizará uno de los siguientes sistemas de coordenadas:
 
 
-## Cartesianas ⟀
+## ℭ𝔞𝔯𝔱𝔢𝔰𝔦𝔞𝔫𝔞𝔰 ⟀
 
 ### (𝓍, 𝓎, 𝓏)
 ```matlab
@@ -14,7 +14,7 @@ Dependiendo de la geometría del problema se utilizará uno de los siguientes si
  z =
      r cos(θ)
 ```
-## Cilíndricas ⌱
+## ℭ𝔦𝔩𝔦𝔫𝔡𝔯𝔦𝔠𝔞𝔰 
 ### (ρ, φ, z)
 ```matlab
  ρ = 
@@ -23,9 +23,9 @@ Dependiendo de la geometría del problema se utilizará uno de los siguientes si
  φ =
      x∡y
 ```
-## Esféricas ⌮
+## 𝔈𝔰𝔣𝔢𝔯𝔦𝔠𝔞𝔰 ⌮
 (r, θ, φ)
-```matlab
+```math
 r = 
      |(x,y,z)|
 φ =
@@ -33,13 +33,34 @@ r =
 θ =
      z⦬ρ
 
+r : ℝ
+θ : 0.. 2π
+φ
+
 ```
 ***
 
-### ⌖ Punto genérico   
 
-####   p⃗  
-####   = x · x̂ + y · ŷ + z · ẑ
+
+
+
+
+
+
+
+### ⌖ Punto genérico   
+```math
+p⃗     
+
+= x · x̂ + y · ŷ + z · ẑ
+= r·r̂ + θ·θ̂ + φ·φ̂
+
+
+```
+
+
+
+
 
 
 ### Diferencial de linea  
