@@ -17,12 +17,9 @@ Dependiendo de la geometría del problema se utilizará uno de los siguientes si
 ```math
  (𝓍, 𝓎, 𝓏)
 
- 𝐱 =
-     ρ·cosφ
- 𝐲 =
-     ρ·sinφ
- 𝐳 =
-     𝑟·cosθ
+ 𝐱 =      ρ·cosφ
+ 𝐲 =      ρ·sinφ
+ 𝐳 =      𝑟·cosθ
 ```
 
 
