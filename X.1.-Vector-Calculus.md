@@ -1,13 +1,68 @@
-# Vector Calculus
-# Vector
+## Vector Calculus
 
-## 𝓿⃗ =  v𝓍 x̂  + v𝓎 ŷ + v𝓏 ẑ
 
+
+
+
+
+
+
+
+###  Vector
+```math
+ 𝓿⃗ =  v𝓍 x̂  + v𝓎 ŷ + v𝓏 ẑ
+```
  ← ↑ → ↓ ⊗ ⊙
 
 
-# Scalar Field
-## U (𝓍,𝓎,𝓏) 
+
+
+
+
+
+
+
+
+
+
+###  Scalar Dot Product 
+```math
+ 𝖵⃗·𝖶⃗ = V 𝖶 cosα
+     =  v𝓍 w𝓍 + v𝓎 w𝓎 + v𝓏 w𝓏
+
+
+```
+
+
+
+
+
+
+
+
+###  Vectorial Cross Product
+```math
+ 𝖵⃗⨯𝖶⃗ = V 𝖶 sinα
+= 
+| 𝐱̂   𝐲̂   𝐳̂  |
+| v𝓍  v𝓎  v𝓏  |
+| w𝓍  w𝓎  w𝓏  |
+
+
+
+```
+
+
+
+
+
+
+
+
+### Scalar Field
+```math
+ U (𝓍,𝓎,𝓏) 
+```math
 ░░░░░░░
 
 
