@@ -66,13 +66,16 @@
 ░░░░░░░
 
 
-# Vector Field
-## 𝓥⃗ (𝓍,𝓎,𝓏) =  v𝓍(𝓍,𝓎,𝓏) x̂  + v𝓎(𝓍,𝓎,𝓏) ŷ + v𝓏(𝓍,𝓎,𝓏) ẑ
+### Vector Field
+```math
+ 𝓥⃗ (𝓍,𝓎,𝓏) =  𝐱̂·v𝓍(𝓍,𝓎,𝓏)  + 𝐲̂·v𝓎(𝓍,𝓎,𝓏) + 𝐳̂·v𝓏(𝓍,𝓎,𝓏)
+```     
 ⇶⇶⇶⇶⇶⇶⇶⇶⇶
 ⬱⬱⬱⬱⬱
 
-# Gradient of Scalar Field
-## ∇U = (∂U/∂𝓍,∂U/∂𝓎,∂U/∂𝓏)
+### Gradient of Scalar Field
+```math
+ ∇U = (∂U/∂𝓍,∂U/∂𝓎,∂U/∂𝓏)
 ```
 U    \_____/
 ∇U   →    ←
