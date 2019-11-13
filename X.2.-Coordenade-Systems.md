@@ -47,6 +47,9 @@ Dependiendo de la geometría del problema se utilizará uno de los siguientes si
 ρ : ℝ
 φ : 0.. τ : mod 2π
 𝑧 : ℝ
+ 
+x⦝y
+ ρ⦨φ
 ```
 
 
@@ -181,4 +184,6 @@ dv
 ρ̂ = cosθ·θ̂ + sinθ·𝑟̂ 
   = cosφ·𝐱̂ + sinφ·𝐲̂ 
 φ̂ = -sinφ·𝐱̂ + cosφ·𝐲̂
+𝐱̂ = cosφ·ρ̂ - sinφ·φ̂ 
+𝐲̂ = sinφ·ρ̂ - cosφ·φ̂ 
 ```
