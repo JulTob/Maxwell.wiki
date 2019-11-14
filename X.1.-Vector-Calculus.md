@@ -77,9 +77,10 @@ Dirección vector de máximo crecimiento de un campo escalar.
 
 ####  Tm of Divergence
 ```math
- ∰[𝓋ℴ𝓁]( ∇⋅𝖵⃗ ) 𝒹𝓋 = ∯[𝛛𝓋ℴ𝓁] 𝖵⃗ ⋅ 𝒹𝓐⃗
+ ∰[𝓋ℴ𝓁]( ∇⋅𝖵⃗ ) 𝒹𝓋 = ∯[𝛛𝓋ℴ𝓁] 𝖵⃗⋅𝒹𝓐⃗
 
-𝓥⃗
+𝛷(𝖵⃗)  = Source output 
+Ψₐ(𝖵⃗) = Flux through surface
 ```
 
 
@@ -87,31 +88,43 @@ Dirección vector de máximo crecimiento de un campo escalar.
 
 
 
-# Curl of Vector Field
-## ∇ ⨯ 𝓥⃗ = 
-```oracle
-| x̂     ŷ      ẑ    |
+###  Curl of Vector Field
+```math
+ ∇ ⨯ 𝖵⃗ = 
+| 𝐱̂     𝐲̂       𝐳̂  |
 | ∂/∂𝓍  ∂/∂𝓎   ∂/∂𝓏 |
 | v𝓍    v𝓎      v𝓏  |
-
 ```
 ⬢ Fuente de rotación : 
   ⊙ = ⤽⟲  
   ⊗ = ⤼⟳ 
 
-⬢ Campo conservative : 0   ⬱⬱    
- ∇ ⨯ 𝓥⃗ ⇒ 𝓥⃗ = -∇U
+⬢ Campo conservativo : 0   ⬱⬱    
+```math
+ ∇ ⨯ 𝖵⃗ ⇒ 𝖵⃗ = -∇U
+```
+
+
+
+
+
 
 ####  Tm of Stokes
 ```math
- ∯𝓈 ∇⨯𝓥⃗ ⋅ 𝒹𝒮⃗ =  ∮[𝛛𝓈] 𝓥⃗ ⋅ 𝒹𝓛⃗
+ ∯𝓈 ∇⨯𝖵⃗ ⋅𝒹𝐒⃗ =  ∮[𝛛𝓈] 𝖵⃗⋅𝒹𝓛⃗
 ```
+
+
+
+
+
+
 
 
 ####  Identities
 ```math 
-∇ ⨯ ∇U =  0
-∇(∇⨯𝓥⃗) =  0
+∇⨯ ∇U =  0
+∇·(∇⨯𝖵⃗) =  0
 ```
 
 ####  Laplacian
