@@ -77,7 +77,7 @@ Dirección vector de máximo crecimiento de un campo escalar.
 
 ####  Tm of Divergence
 ```math
- ∰[𝓋ℴ𝓁]( ∇⋅𝓥⃗ ) 𝒹𝓋 = ∯[𝛛𝓋ℴ𝓁] 𝓥⃗ ⋅ 𝒹𝓐⃗
+ ∰[𝓋ℴ𝓁]( ∇⋅𝖵⃗ ) 𝒹𝓋 = ∯[𝛛𝓋ℴ𝓁] 𝖵⃗ ⋅ 𝒹𝓐⃗
 
 𝓥⃗
 ```
