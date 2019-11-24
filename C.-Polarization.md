@@ -26,5 +26,15 @@ uy
 
 tg a = Ex(z=0,t) / Ey(z=0,t)
 ```
+Polarización elíptica circular
+```Math
+      uy
+      ̣_|_
+   /   |   \  
+__|____|_-__|____ux
+  |    |    |   
+   \___|___/ a
+       |
 
-```
+
+p
