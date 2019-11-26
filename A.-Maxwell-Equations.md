@@ -23,3 +23,18 @@
 
 𝔸⃗(r)=  (𝛍₀/4π) ∫ᵥ ( 𝕛⃗ / 𝑟 ) 𝑑𝑟
 ```
+
+
+
+### Fasoriales
+```math
+E(r',t) = E cos wt 
+        = Re{ E(r) · e(jwt)}
+
+q_v(r',t) = q_0 cos(wt)
+         = Re{q_v(r) · e(jwt) · e(jφ)}
+∇⨯E' = -jµw H'
+∇⨯H' = J' + jw ε E'   
+∇·E' = q_v / ε
+∇·H' = 0
+```
