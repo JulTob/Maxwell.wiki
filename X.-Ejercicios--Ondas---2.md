@@ -30,28 +30,3 @@ fc(1,1;TE) = Xi(1,1) * c /
 
 
 
-
-
-2)
-
- Guía Circular
-radio = 3cm
-Rellena de Poliestileno.
-eps_r = 2.25
-f = 3GHz
-modo dominante
-
-A) Frecuencia de corte 
-fc
-
-B) Longitud de onda en guia
-Lambda_g
-
-C) Constante de fase
-beta
-
-D) Impedancia
-Z
-
-E) Ancho de banda
-BW
