@@ -52,3 +52,26 @@ R + T = 1
 0 <= R
 T <= 1
 ```
+
+
+# Incidencia Oblicua 
+## Sobre conductores perfectas
+```
+ki' = k( uy'·sin(θi) + ux'·cos(θi) )
+    = k[ cos θi ; sin  θi ]
+
+kr' = k( uy'·sin(θr) - ux'·cos(θr) )
+    = k[ -cos θr ; sin  θr ]
+θi = θr
+```
+
+## Sobre dieléctricos 
+```
+E'i(r) = E0i' ·e(-j k1( y·sinθi + z·cosθi )
+E'r(r) = E0r' ·e(-j k1( y·sinθr - z·cosθr )
+E't(r) = E0t' ·e(-j k2( y·sinθt + z·cosθt )
+
+k1·sin(θi) = k2·sin(θt)
+n1·sin(θi) = n2·sin(θt) 
+θi = θr
+```
