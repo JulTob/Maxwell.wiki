@@ -79,3 +79,8 @@ La impedancia intrinseca es compleja
 α = β = √(ω*μ*σ/2)
 η = (1 + ⅈ)α/σ
 ```
+
+# Flujo de Potencia
+```
+S' = E'×H'
+⟨S'⟩ = Re{E'×H'*}/2
