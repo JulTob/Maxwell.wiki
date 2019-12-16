@@ -1,11 +1,11 @@
 # Campos Electromagnéticos
 
-####   Carga  
+####   Carga  `[Coulomb] = [C]`
 ```math
 q 
 e⁻ = -1.6 E–19 [C]
 ```
-[Coulomb] = [C]
+
 
 ####   Densidad de Carga
 dq = ρ<sub>v</sub> dv
@@ -14,7 +14,7 @@ dq = ρ<sub>v</sub> dv
 
 𝑑𝑄 = 𝑞ₗ 𝑑𝑙 = 𝑞ₐ 𝑑𝑎 = 𝑞ᵥ 𝑑𝓋
 
-#### Corriente [C/s=Amp]
+#### Corriente `[C/s=Amp]`
 dq = I dt  
 
 #### Current Density [A/m2]
