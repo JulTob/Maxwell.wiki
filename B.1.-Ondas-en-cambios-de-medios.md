@@ -119,7 +119,16 @@ R+T = 1
 ```
 
 ## Angulo de Brewster
-Angulo en el que ya no hay reflexion
+Angulo en el que ya no hay reflexion. Toda la onda se transmite.
 ```Matlab
 θ_Brew = arctan( n2/n1)
+```
+## Angulo Crítico
+No se transmite potencia.
+Ley de Snell.
+```Matlab
+n1 sin θi = n2 sin θt
+->
+n1 sin θic = n2 sin π/2
+θic arcsin n2/n1
 ```
