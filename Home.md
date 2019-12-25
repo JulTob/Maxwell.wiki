@@ -63,11 +63,17 @@ J' = σ E'
 #### Electric Work 
 ```Ada
 W = Q·(V_B - V_A)   
+  = Q·ΔV
   = ∫ F'·dl'
+  = Δ·Ec
 V(r') = V0 + Q / 4π ε0 r  
 V_AB = -V_BA
 --  Poisson
 ∇²V = - q_v / ε0
+
+F_em = q(E+ ν×B)
+F_m = ∫ I dl' × B'
+F1' = (μ·I1·I2/4π) ∫∫ dl1×dl2×ur'/r² ; r=r21
 ```
 
 
@@ -181,6 +187,21 @@ H' = uφ' I / 4π R [cos(α+) - cos(α-)]
 H' = uφ' I / 2π R  
 --  Plano Inf
 H'  = κ'×R' /2
+
+--Torque = momento
+τ' = r' × F' = m'×B'
+-- Momento dipolar magnetico
+m = I·S_area·un'
+
+-- Potencial Vectorial Magnetico
+A' = (μ/4π) · I ∫ dl'/R
+B = (m·μ0/4π·r³) (2·cos(θ)ur' + senθ uθ'
+
+m' = χm·H'
+B = μH
+μr = 1+χm
+μ = μ0·μr
+
 ```
 
 
@@ -205,6 +226,13 @@ B    [Tesl]
   = ∮ A' · dl' 
 ```
 
+#### Εm FOrce
+```Ada
+Ε = -N dΦm/dt
+∇×E ~= - dB/dt
+∇×Em = ∇×(u'×B')
+∇×E ~= - dB/dt + ∇×(u'×B')
+```
 
 
 
@@ -235,6 +263,9 @@ c=1/√ε0·µ0 =3ᴇ8
 Θ(E) = Ψ(Bº)
 Θ(H) = Ψ(J+Dº)
 
+Id = ∫ Jd ds 
+   = ∫ Dº ds
+F' = q(E+ ν×B)
 ```
 
 
