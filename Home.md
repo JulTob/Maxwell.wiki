@@ -8,6 +8,12 @@ q_v = -e·N
 ```
 
 
+
+
+
+
+
+
 ####   Densidad de Carga
 dq = ρ<sub>v</sub> dv
    = ρ<sub>s</sub> ds 
@@ -15,14 +21,31 @@ dq = ρ<sub>v</sub> dv
 
 𝑑𝑄 = 𝑞ₗ 𝑑𝑙 = 𝑞ₐ 𝑑𝑎 = 𝑞ᵥ 𝑑𝓋
 
+
+
+
+
+
+
+
+
 #### Corriente `[C/s=Amp]`
 ```Ada
 dq = I dt  
 I = dq/dt  = Q·
 ```
 
+
+
+
+
+
+
+
+
+
 #### Current Density [A/m2]
-```
+```Ada
 J' = I â
    = dI/ds un'
    = q_v· ν'   -- νelocity
@@ -31,6 +54,11 @@ J' = I â
 --  Conductividad
 J' = σ E'
 ```
+
+
+
+
+
 
 #### Electric Work 
 ```Ada
@@ -41,10 +69,27 @@ V_AB = -V_BA
 --  Poisson
 ∇²V = - q_v / ε0
 ```
+
+
+
+
+
+
+
 #### Fuerza de Coulomb
 ```Ada
 Fc' = k q1·q2 (r1'-r0') / |r1'-r0'|**3
 ```
+
+
+
+
+
+
+
+
+
+
 
 #### Electric Intensity
 ```Ada
@@ -62,6 +107,9 @@ E' = -∇V
 ∮E'·dl' = 0 = ∫ ∇×E' ·ds'
   ∇×E' = 0
 ```
+
+
+
 #### Electric Density
 ```Ada
 D'    [C/m2]
@@ -80,7 +128,18 @@ D' = ur' · Q / 4π r²
 D' = uR' · q_l / 2π R
 --  Planal
 D' = ud' · q_s / 2
+
+P' = χe·ε0·E'
+   χe = εr - 1
+  q_ps = P'·un'  -- Densidad Superficial de polarizacion
+  q_pv = -∇·P'  --  Volumetrica
+  Q_ps =  ∫ q_ps ds;  Q_pv =  ∫ q_pv dv; Q = Q_ps + Q_pv = 0
+   
 ```
+
+
+
+
 #### Current Induction
 ```
 u' = -er/m  ·E'
@@ -90,20 +149,66 @@ u' = -er/m  ·E'
 R = length / σ_resistivity·Surf
 ```
 ##### Condensador
-```
+```Ada
 C = Q / V
+C = ε dS / dl    ; ∇·J' = 0
 ```
+
+
+
+
+
+
+
+
+
 
 #### Magnetic Intensity
 ```Ada
 H    [A/m]
--- Biot_Savant
+--  Ampere
+∮H'·dl' = I_enc
+-- Stokes
+I_enc = ∮H'·dl' = ∫ J' ds
+∇×H' = J'
+
+-- Biot Savant
 dH' = I dl'×uR' / 4π R²
    = I dl'×R' / 4π R³
+--  Hilo en R radial
+H' = uφ' I / 4π R [cos(α+) - cos(α-)]
+-- Hilo infinito
+H' = uφ' I / 2π R  
+--  Plano Inf
+H'  = κ'×R' /2
 ```
+
+
+
+
+
+
+
+
+
+
+
+
+
 #### Magnetic Density
+```Ada
 B    [Tesl]
     =µH
+--  Flujo Magnetico
+Ψ = ∫ B' · ds' 
+  = ∫ ∇×A' · ds' 
+  = ∮ A' · dl' 
+```
+
+
+
+
+
 #### Velocidad de la Luz
 c=3E8
 #### Permeabilidad del vacío
@@ -117,8 +222,19 @@ c=1/√ε0·µ0 =3ᴇ8
 ```math
 ∇·D = q_v
 ∇·B = 0
-∇×E = - B'
-∇×H = J + D'
+∇×E = - Bº
+∇×H = J + Dº
+
+∮D·ds = Q
+∮B·ds = 0
+∮E·dl = -∂ ∫B·ds /∂t = -∂ ∫B·ds /∂t
+∮H·dl = ∫( J + ∂D/∂t )·ds
+
+Φ(E) = Q
+Φ(B) = 0
+Θ(E) = Ψ(Bº)
+Θ(H) = Ψ(J+Dº)
+
 ```
 
 
