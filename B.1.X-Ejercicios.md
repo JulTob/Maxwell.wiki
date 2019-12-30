@@ -16,4 +16,4 @@ distancia_de_penetración :=
 
 freq_limite = 1.06103 E-9
 ```
-Aisla para frecuencias superiores a 1.06 E-9, ~1 nano-Hertz
+## Aisla para frecuencias superiores a 1.06 E-9, ~1 nano-Hertz
