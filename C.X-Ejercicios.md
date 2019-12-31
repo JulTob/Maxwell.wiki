@@ -23,3 +23,17 @@ E(x,y) = [ (2-j)ûx - (2-j)ûy ] e(-jxy/sqrt(2))  [V/m]
   Δφ = π
 return Lineal Dextrogira
 ```
+```Ada
+E(y,z) =(1+j) [ ûy + ûz ] e(-j20·pi·(y-z))  [V/m]
+-- C(ê1 + p{Δφ}ê2)
+  p = 1
+  Δφ = 0
+return Lineal Dextrogira
+```
+```Ada
+E(y,z) = [(√3+j)  ûx + 2j·ûy ] e(-j20·pi·(z/3))  [V/m]
+-- C(ê1 + p{Δφ}ê2)
+  p = √[(√3^2)+1^2]/√[2^2] =  √[(3)+1]/2 = 2/2 = 1 
+  Δφ = 30º
+return circular dextrogira
+```
