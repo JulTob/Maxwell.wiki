@@ -1,10 +1,10 @@
 # Polarización
-Teniendo un campo del tipo
+Teniendo un campo del tipo *onda plana*:
 ``` Matlab
 E'(r',t) = 
-  E_01 cos( ωt - k'·r' + φ_1) ℰ1
+  E_01 cos( ωt - k'·r' + φ_1) ê1
   +
-  E_02 cos( ωt - k'·r' + φ_2) ℰ2
+  E_02 cos( ωt - k'·r' + φ_2) ê2
 ```
 Definimos:
 ```Ada
@@ -17,11 +17,14 @@ Las situaciones que se nos presentan son:
    * ΔΦ = 0  V  ±π
 
 - **Polarización circular**   
-   * p  = 1  ∧
+   * p  = 1  &
    * ΔΦ = ±π/2
 
 - **Polarización eliptica**   
    * otros
+
+ΔΦ >0 : Negativa, a izquierdas, sentido horario, levogiro    
+ΔΦ <0 : Positiva, a derechas, sentido antihorario, dextrogiro
 
 Si el desfase es positivo la polarización es a izquierdas, mientras que si el desfase es positivo la polarización es a derechas.
 
