@@ -1,0 +1,13 @@
+```Ada
+E(r,t) = 3 sen(wt -Bz) ê1 
+       + 6 sen(wt -Bz + 75º) ê2
+-- ? --
+p = 6/3
+Δφ = 75º
+return "Elíptica Dextrógira"
+```
+```Ada
+Ey' (x,t) = 0.4 cos(3πE7(t-x/c) )
+Ez' (x,t) = 0.4 sen(3πE7(t-x/c) )
+          = 0.4 cos(3πE7(t-x/c) )
+```
