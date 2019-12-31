@@ -23,8 +23,8 @@ Las situaciones que se nos presentan son:
 - **Polarización eliptica**   
    * otros
 
-ΔΦ >0 : Negativa, a izquierdas, sentido horario, levogiro    
-ΔΦ <0 : Positiva, a derechas, sentido antihorario, dextrogiro
+ΔΦ >0 : Negativa, a izquierdas, sentido horario, dextrogiro    
+ΔΦ <0 : Positiva, a derechas, sentido antihorario, levogiro
 
 Si el desfase es positivo la polarización es a izquierdas, mientras que si el desfase es positivo la polarización es a derechas.
 
