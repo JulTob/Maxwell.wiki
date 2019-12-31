@@ -15,3 +15,10 @@ p = 0.4 / 0.4 = 1
 Dfase= - pi/2 
 Circular levogira
 ```
+```Ada
+E(x,y) = [ (2-j)ûx - (2-j)ûy ] e(-jxy/sqrt(2))  [V/m]
+-- C(ê1 + p{Δφ}ê2)
+  = (2-j)[ ûx - ûy]
+  p = 1
+  Δφ = π
+```
