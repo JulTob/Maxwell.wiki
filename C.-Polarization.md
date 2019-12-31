@@ -77,3 +77,13 @@ __|____|_-__|____ux
 
 
 p
+```
+
+# Forma fasorial
+La amplitud compleja:
+```Ada
+Ec = C( ê1 + p e(j Δφ) ê2
+   C = E01·e(j·φ1)
+```
+
+
