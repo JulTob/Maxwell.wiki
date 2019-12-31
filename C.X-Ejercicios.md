@@ -9,5 +9,9 @@ return "Elíptica Dextrógira"
 ```Ada
 Ey' (x,t) = 0.4 cos(3πE7(t-x/c) )
 Ez' (x,t) = 0.4 sen(3πE7(t-x/c) )
-          = 0.4 cos(3πE7(t-x/c) )
+          = 0.4 cos(3πE7(t-x/c) - π/2 )
+-- ? --
+p = 0.4 / 0.4 = 1
+Dfase= - pi/2 
+Circular levogira
 ```
