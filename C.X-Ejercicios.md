@@ -35,5 +35,12 @@ E(y,z) = [(√3+j)  ûx + 2j·ûy ] e(-j20·pi·(z/3))  [V/m]
 -- C(ê1 + p{Δφ}ê2)
   p = √[(√3^2)+1^2]/√[2^2] =  √[(3)+1]/2 = 2/2 = 1 
   Δφ = 30º
+return eliptica dextrogira
+```
+```Ada
+E(y,z) = [(2|30º  ûx + 2|π/2·ûy ] e(-j20·pi·(z/3))  [V/m]
+-- C(ê1 + p{Δφ}ê2)
+  p = 1
+  Δφ = 60º
 return circular dextrogira
 ```
