@@ -1,4 +1,13 @@
+Transmiten ondas EM entre dos puntos aislando el medio-
+Se emplean en frecuencias de `300MHz-300GHz`
 # Rectangulares
+```Ada
+--  Caracteristicas:
+Δy = b
+Δx = a
+k = z
+ε, μ
+```
 ## Modos TE
 ```Ada
 TE(m,n)
