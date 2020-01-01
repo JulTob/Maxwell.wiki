@@ -44,3 +44,21 @@ E(y,z) = [(2|30º  ûx + 2|π/2·ûy ] e(-j20·pi·(z/3))  [V/m]
   Δφ = 60º
 return circular dextrogira
 ```
+```Ada
+Eº(z,t) = 3·sen(ωt-βz)·6·sen(ωt-βz+75º) [V/m]
+ p = 6/3 = 2
+ Δφ = 75º
+ return Eliptica
+```
+```Ada
+Eº(y,z) = (1+j)(uy+uz)e·(-j20π(y-z) [V/m]
+ p = 1
+ Δφ = 0
+return Lineal
+```
+```Ada
+Eº(x,y) = [(2-j) ux - (2-j) uy] e(-j(x+y)/√2) [V/m]
+ p = 1
+ Δφ = 180º
+return Lineal
+```
