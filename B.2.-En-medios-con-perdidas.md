@@ -1,4 +1,6 @@
 # Ondas planas en medios con perdidas
+
+
 La permitividad es compleja
 ```
 ε_c = ε ( 1 - j σ/ωε )
