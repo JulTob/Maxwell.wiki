@@ -20,7 +20,7 @@ c = 1/√ε0·µ0
 #### Permitividad del vacío
 ```Ada
 ε0 = 1/36π E–9  ≅8.854 E–12  [F/m] 
-
+```
 
 
 
@@ -78,26 +78,6 @@ J' = σ E'
 
 
 
-#### Electric Work 
-```Ada
-W = Q·(V_B - V_A)   
-  = Q·ΔV
-  = ∫ F'·dl'
-  = Δ·Ec
-V(r') = V0 + Q / 4π ε0 r  
-V_AB = -V_BA
---  Poisson
-∇²V = - q_v / ε0
-
-F_em = q(E+ ν×B)
-F_m = ∫ I dl' × B'
-F1' = (μ·I1·I2/4π) ∫∫ dl1×dl2×ur'/r² ; r=r21
-```
-
-
-
-
-
 
 
 #### Fuerza de Coulomb
@@ -111,25 +91,21 @@ k = 1/4π·ε
 
 
 
-
-
-
-
-
-
-
 #### Electric Intensity
 ```Ada
-E    [V/m]
+E    [V/m] = [N/C]
 E' = F'/q
 E = V/dist
 E' = -∇V
 
 'dE = 'ur k dQ /r^2
+  'E = k ∫ 'ur q_x/r^2  dx 
 --  de Punto
     dE' = [ q / 4π·ε0·r**2  ]·dr'
+    'E = 'ur = q / 4π·ε0·r**2
 --  de Hilo
     dE' = [ q_l / 2π·ε0·ρ  ]·dρ'
+    'E = 'uρ  q_l / 2π·ε0·ρ  
 --- E a la mediatriz de una carga lineal infinita
     'E = 2k q_l senα /r
 --- E campo en la mediatriz de una carga lineal infinita
@@ -140,11 +116,19 @@ E' = -∇V
     'E = 2π k q_s ( 1-  x/ (x²+a²)**(1/2) )
 --- Campo en la vecindad de un plano infinito
     'E = 2π k q_s
+    'E = 'un  q_s / 2·ε0  
  
 
 --  Stokes
-∮E'·dl' = 0 = ∫ ∇×E' ·ds'
-  ∇×E' = 0
+Ω(E) = ∮E'·dl' = 0 =  ∫ ∇×E' ·ds' 
+Φ(E) = ∮ E'·ds' 
+
+--Electrostática EN el espacioLibre
+  ∇×E' = 0  
+  Ω(E) = 0
+  -- Coulomb
+  ∇·'E = q_v / ε
+  Φ(E) = Q_in/ ε
 
 ```
 
@@ -179,20 +163,32 @@ P' = χe·ε0·E'
   q_pv = -∇·P'  --  Volumetrica
   Q_ps =  ∫ q_ps ds;  Q_pv =  ∫ q_pv dv; 
   Q = Q_ps + Q_pv = 0
+'D = 
    
 ```
 
 #### Potencial Electrico y energia potencial electrostatica
 ```Ada
 -- Potencial electrico de una carga puntual
-V = k Q / r     [volt]
+'E = -∇V = -'grad(V)
 ---- Campo escalar continuo
 ---- E va de potenciales mayores a menores
+
 V = ∑Vi --Superposicion
+
+-- de carga puntual respecto a V(infinito)=0
+V = k Q / r     [volt] 
+
 -- diferencial de potencial
-dV = k dQ / r
+dV = k dQ / r    -- r = p-p0
    = dQ/4π·ε·r
-'E = -∇V = -'grad(V)
+V = k ∫ q_x/r  dx
+ 
+-- de momento dipolar electrico
+V = 'p·'ur k / r²
+  -- 'p = q·'d
+
+
 -- Potencial desde el campo electrico
 V(A)-V(B) = V_AB 
    = -∫<B,A> E dr
@@ -201,15 +197,40 @@ Energia_potencial = q V
 -- Energia Electrostatica
 we = 'E·'D /2 = εE² /2 [J/m3]  -- Dnsidad
 We = ∫∫∫ we dvolm [J]
+
 ```
+
+
+
+
+
+
+#### Electric Work 
+```Ada
+W = Q·(V_B - V_A)   
+  = Q·ΔV
+  = ∫ F'·dl'
+  = Δ·Ec
+V(r') = V0 + Q / 4π ε0 r  
+V_AB = -V_BA
+--  Poisson
+∇²V = - q_v / ε0
+
+F_em = q(E+ ν×B)
+F_m = ∫ I dl' × B'
+F1' = (μ·I1·I2/4π) ∫∫ dl1×dl2×ur'/r² ; r=r21
+```
+
+
+
 
 
 #### Conductores
 ```Ada
---  La carga de un conductor se situa en la frontera del medio conductor
---  El campo electrico en el interior se anula
+--  La carga de un conductor se situa en la frontera del medio conductor q_vin = 0
+--  El campo electrico en el interior se anula Ein = 0
 --  El potencial en el interior es igual al de la superficie
--- En la superficie el campo electrico es normal a la superficie y modulo E = q_s / ε
+-- En la superficie el campo electrico es normal a la superficie y modulo E = q_s / ε_ext
 ```
 #### Current Induction
 ```
