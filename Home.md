@@ -15,13 +15,15 @@ q_v = -e·N
 
 
 ####   Densidad de Carga
+```Ada
 dq = ρ<sub>v</sub> dv
    = ρ<sub>s</sub> ds 
    = ρ<sub>ℓ</sub> dℓ
 
 𝑑𝑄 = 𝑞ₗ 𝑑𝑙 = 𝑞ₐ 𝑑𝑎 = 𝑞ᵥ 𝑑𝓋
-
-
+dQ = q_l dl = q_a da = q_v dv
+ [C/m^x]
+```
 
 
 
@@ -32,7 +34,8 @@ dq = ρ<sub>v</sub> dv
 #### Corriente `[C/s=Amp]`
 ```Ada
 dq = I dt  
-I = dq/dt  = Q·
+I = dq/dt  = Q/t 
+I = ∫ 'J·'dA
 ```
 
 
@@ -84,7 +87,10 @@ F1' = (μ·I1·I2/4π) ∫∫ dl1×dl2×ur'/r² ; r=r21
 
 #### Fuerza de Coulomb
 ```Ada
+Fc' = k q·Q ('r10^) / |r10'|**2
 Fc' = k q1·q2 (r1'-r0') / |r1'-r0'|**3
+k = 1/4π·ε
+  = 9E9 [Nm2/C2]
 ```
 
 
@@ -104,26 +110,40 @@ E' = F'/q
 E = V/dist
 E' = -∇V
 
+'dE = 'ur k dQ /r^2
 --  de Punto
     dE' = [ q / 4π·ε0·r**2  ]·dr'
 --  de Hilo
     dE' = [ q_l / 2π·ε0·ρ  ]·dρ'
+--- E a la mediatriz de una carga lineal infinita
+    'E = 2k q_l senα /r
+--- E campo en la mediatriz de una carga lineal infinita
+    'E = 2k q_l / r
+--- Campo en el eje de un anillo de radio a
+    'E = k Q x / (x²+a²)**(3/2)
+--- Campo en el eje de un disco de radio a
+    'E = 2π k q_s ( 1-  x/ (x²+a²)**(1/2) )
+--- Campo en la vecindad de un plano infinito
+    'E = 2π k q_s
+ 
 
 --  Stokes
 ∮E'·dl' = 0 = ∫ ∇×E' ·ds'
   ∇×E' = 0
+
 ```
 
 
 
 #### Electric Density
+> in materials
 ```Ada
-D'    [C/m2]
-    =ε E'
+D'    [C/m2]   -- Desplazamiento Electrico
+    =ε E'  
 --  Permitividad del Medio
 ε = ε_0·ε_rel
 --  Flujo
-Φ = Q_enc = ∮ D'·ds'
+Φ(D) = Q_enc = ∮ D'·ds'
   -- Tma de Divergencia
   ∮ D'·ds' = ∫ ∇·D' dv
   Q = ∫ q_v dv
@@ -135,17 +155,47 @@ D' = uR' · q_l / 2π R
 --  Planal
 D' = ud' · q_s / 2
 
+-- Momento dipolar electrico
+p' = q·'d
+
 P' = χe·ε0·E'
    χe = εr - 1
   q_ps = P'·un'  -- Densidad Superficial de polarizacion
   q_pv = -∇·P'  --  Volumetrica
-  Q_ps =  ∫ q_ps ds;  Q_pv =  ∫ q_pv dv; Q = Q_ps + Q_pv = 0
+  Q_ps =  ∫ q_ps ds;  Q_pv =  ∫ q_pv dv; 
+  Q = Q_ps + Q_pv = 0
    
 ```
 
+#### Potencial Electrico y energia potencial electrostatica
+```Ada
+-- Potencial electrico de una carga puntual
+V = k Q / r     [volt]
+---- Campo escalar continuo
+---- E va de potenciales mayores a menores
+V = ∑Vi --Superposicion
+-- diferencial de potencial
+dV = k dQ / r
+   = dQ/4π·ε·r
+'E = -∇V = -'grad(V)
+-- Potencial desde el campo electrico
+V(A)-V(B) = V_AB 
+   = -∫<B,A> E dr
+Energia_potencial = q V
+
+-- Energia Electrostatica
+we = 'E·'D /2 = εE² /2 [J/m3]  -- Dnsidad
+We = ∫∫∫ we dvolm [J]
+```
 
 
-
+#### Conductores
+```Ada
+--  La carga de un conductor se situa en la frontera del medio conductor
+--  El campo electrico en el interior se anula
+--  El potencial en el interior es igual al de la superficie
+-- En la superficie el campo electrico es normal a la superficie y modulo E = q_s / ε
+```
 #### Current Induction
 ```
 u' = -er/m  ·E'
@@ -218,12 +268,29 @@ B = μH
 
 #### Magnetic Density
 ```Ada
-B    [Tesl]
-    =µH
+B    [Tesla]
+    = µH
+    = µ0 ('H+'M)
 --  Flujo Magnetico
 Ψ = ∫ B' · ds' 
   = ∫ ∇×A' · ds' 
   = ∮ A' · dl' 
+-- Ampere
+ I_T = ∮ 'H·'dl
+     = ∮ 'B·'dl /µ
+-- Biot Savart
+'dB = (µ0/4π) I 'dl×'r / r³
+
+
+--- Campos B usuales
+----  cable infinito a distancia r
+'B(r) = 'uφ µ I / 2π r
+----  cable finito
+'B(r) = 'uφ (sinα1-sinα2) µ I / 2π r
+----  Espira
+'B(z) = 'uz µ I ( a²/ (a²+z²)^(3/2)
+--  Solenoide inf
+'B = uz' n µ I 
 ```
 
 #### Εm FOrce
@@ -232,8 +299,30 @@ B    [Tesl]
 ∇×E ~= - dB/dt
 ∇×Em = ∇×(u'×B')
 ∇×E ~= - dB/dt + ∇×(u'×B')
+-- FUerza Electromotriz
+emf = -dΦm/dt [V]
+-- Flujo Magnetico
+ Φm = ∫'B·'dA 
+
+-- Fuerza sobre una carga en campo EM
+'F = q('ν×'B) [N]
+'dF = I('dl×'B)  --Sobre un diferencial de longitud con corriente
 ```
 
+#### Magnetizacion
+```Ada
+-- momento dipolar magn
+'m = I·'s [A·m2]
+'M = χm 'H [A/m] --Imanacion
+µ = µ0 (1+ χm) 
+-- χm : susceptibilidad magnetica
+'Jsm = 'M × 'n -- COrriente superficial de magn
+'Jvm = ∇×'M  -- COrriente volum de magn
+
+-- Energia magnetostatica
+wh = µ H²/2 = 'B·'H/2
+Wh = ∫∫∫ wh dv
+```
 
 
 
@@ -268,4 +357,22 @@ Id = ∫ Jd ds
 F' = q(E+ ν×B)
 ```
 
+#### Condiciones de contorno
+```Ada
+'n·('D1 - 'D2) = q_s
+'n×('E1 - 'E2) = 0
+'n·('B1 - 'B2) = 0
+'n×('H1 - 'H2) = 'Js
+```
 
+
+-- Figuras comunes
+```Ada
+L_circunferencia = 2πr
+A_circulo = πr²
+V_esfera = 4πr³/3
+A_esfera = 4πr²
+V_cilindro = πr²h
+A_lat_cilindro = 2πrh
+
+```
