@@ -366,13 +366,78 @@ F' = q(E+ ν×B)
 ```
 
 
--- Figuras comunes
+#### Figuras comunes
 ```Ada
 L_circunferencia = 2πr
+L_arco = θR
 A_circulo = πr²
+A_arco = θR/2
 V_esfera = 4πr³/3
 A_esfera = 4πr²
 V_cilindro = πr²h
 A_lat_cilindro = 2πrh
 
+-- Integracion en un disco mazizo
+∫∫<S> f(r) dS = ∫ f(r)·2πr dr
+-- Integracion en un cilindro mazizo
+∫∫∫<v> f(r) dV = ∫ f(r)·2πr·h· dr
+-- Integracion en una esfera maziza
+∫∫∫<v> f(r) dV = ∫ f(r)·4πr² dr
+
+∫<L>dl = L
+∫∫<S> ds = S
+∫∫∫<V> dv = V
+```
+
+#### Trigonometria circular
+```Ada
+h /| s
+∠θ_|
+ c
+
+sen θ = s/h
+cos θ = c/h
+tng θ  = s/c
+
+csc θ = 1/senθ = h/s
+sec θ = 1/cosθ = h/c
+ctg θ = 1/tgθ  = c/s
+h² = c² + s²
+cos²θ + sen²θ = 1
+
+Anglº | Rad | sen A | cos A | tg A
+0º    | 0   | 0     | 1     | 0
+30º   | π/6 | 1/2   | √3/2  | √3/3 
+45º   | π/4 | √2/2  | √2/2  | 1 
+60º   | π/3 | √3/2  | 1/2   | √3
+90º   | π/2 | 1     | 0     | inf
+120º  | 2π/3| √3/2  | -1/2  | -√3
+180º  | π   | 0     | -1    | 0
+
+\  | -A  |A+90º|A+180º|90º-A|180º-A|A+270º|A-270º|
+sen|-senA| cosA|-senA |cosA | senA |-cosA |-cosA
+cos| cosA|-senA|-cosA |senA |-cosA | senA |-senA
+tng|-tngA|-ctgA| tngA |ctgA |-tgA  |-ctgA | ctgA
+
+sen(A+B) = senA cosB + cosA senB
+cos(A+B) = cosA cosB - senA senB
+sen(A-B) = senA cosB - cosA senB
+cos(A-B) = cosA cosB + senA senB
+sen 2A = 2 senA cosA
+cos 2A = cos²A-sen²A
+sen² A/2 = (1-cosA)/2 
+cos² A/2 = (1+cosA)/2 
+e(iA) = cosA + jsenA
+e(-iA)= cosA - jsenA
+ cos A = (e(iA) + e(-iA)) /2
+ sin A = (e(iA) - e(-iA))/2j
+
+senAsenB = ( cos(A-B) - cos(A+B) )/2
+cosAcosB = ( cos(A-B) + cos(A+B) )/2
+senAcosB = ( sen(A-B) + sen(A+B) )/2
+
+senA + senB = 2 sen( (A+B)/2 ) cos( (A-B) /2 )
+senA - senB = 2 cos( (A+B)/2 ) sen( (A-B) /2 )
+cosA + cosB = 2 cos( (A+B)/2 ) cos( (A-B) /2 )
+cosA - cosB = 2 sen( (A+B)/2 ) sen( (A-B) /2 )
 ```
