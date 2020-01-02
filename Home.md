@@ -15,11 +15,11 @@ q_v = -e·N
 
 
 ####   Densidad de Carga
-```Ada
+
 dq = ρ<sub>v</sub> dv
    = ρ<sub>s</sub> ds 
    = ρ<sub>ℓ</sub> dℓ
-
+```Ada
 𝑑𝑄 = 𝑞ₗ 𝑑𝑙 = 𝑞ₐ 𝑑𝑎 = 𝑞ᵥ 𝑑𝓋
 dQ = q_l dl = q_a da = q_v dv
  [C/m^x]
