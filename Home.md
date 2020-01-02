@@ -1,11 +1,26 @@
 # Campos Electromagnéticos
 
+
+
 ####   Carga  `[Coulomb] = [C]`
-```math
+```Ada
 q 
 e⁻ = -1.6 E–19 [C]
 q_v = -e·N
 ```
+#### Velocidad de la Luz
+```Ada
+c = 3E8 [m/s]
+c = 1/√ε0·µ0
+```
+#### Permeabilidad del vacío
+```Ada
+µ0 = 4πE–7 [H/m]  -- Henry/meter
+```
+#### Permitividad del vacío
+```Ada
+ε0 = 1/36π E–9  ≅8.854 E–12  [F/m] 
+
 
 
 
@@ -293,7 +308,7 @@ B    [Tesla]
 'B = uz' n µ I 
 ```
 
-#### Εm FOrce
+#### ΕM Force
 ```Ada
 Ε = -N dΦm/dt
 ∇×E ~= - dB/dt
@@ -326,17 +341,10 @@ Wh = ∫∫∫ wh dv
 
 
 
-#### Velocidad de la Luz
-c=3E8
-#### Permeabilidad del vacío
-µ0=4πE–7
-#### Permitividad del vacío
-ε0=1/36π E–9  ≅8.854 E–12
 
-c=1/√ε0·µ0 =3ᴇ8
 
 ### Maxwell
-```math
+```Ada
 ∇·D = q_v      -- Gauss
 ∇·B = 0        -- monopolos
 ∇×E = - Bº     -- Lenz-Faraday
