@@ -337,14 +337,14 @@ c=1/√ε0·µ0 =3ᴇ8
 
 ### Maxwell
 ```math
-∇·D = q_v
-∇·B = 0
-∇×E = - Bº
-∇×H = J + Dº
+∇·D = q_v      -- Gauss
+∇·B = 0        -- monopolos
+∇×E = - Bº     -- Lenz-Faraday
+∇×H = J + Dº   -- Ampere Maxwell
 
 ∮D·ds = Q
 ∮B·ds = 0
-∮E·dl = -∂ ∫B·ds /∂t = -∂ ∫B·ds /∂t
+∮E·dl = -∫ ∂B/∂t ·ds  = -∂ ∫B·ds /∂t
 ∮H·dl = ∫( J + ∂D/∂t )·ds
 
 Φ(E) = Q
@@ -355,6 +355,15 @@ c=1/√ε0·µ0 =3ᴇ8
 Id = ∫ Jd ds 
    = ∫ Dº ds
 F' = q(E+ ν×B)
+
+
+-- Fasorial
+∇·E = q_v/ε   
+∇·H = 0       
+∇×E = -jωμ H
+∇×H = J + jωε E
+  -- Diferencial
+  ∇×B = μJ + εμ ∂E/∂t
 ```
 
 #### Condiciones de contorno
@@ -366,6 +375,9 @@ F' = q(E+ ν×B)
 ```
 
 
+
+
+*****
 #### Figuras comunes
 ```Ada
 L_circunferencia = 2πr
