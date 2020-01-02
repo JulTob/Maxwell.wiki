@@ -163,7 +163,7 @@ P' = χe·ε0·E'
   q_pv = -∇·P'  --  Volumetrica
   Q_ps =  ∫ q_ps ds;  Q_pv =  ∫ q_pv dv; 
   Q = Q_ps + Q_pv = 0
-'D = 
+
    
 ```
 
@@ -197,7 +197,7 @@ Energia_potencial = q V
 -- Energia Electrostatica
 we = 'E·'D /2 = εE² /2 [J/m3]  -- Dnsidad
 We = ∫∫∫ we dvolm [J]
-
+We = C·V² /2 
 ```
 
 
@@ -207,6 +207,8 @@ We = ∫∫∫ we dvolm [J]
 
 #### Electric Work 
 ```Ada
+dW = 'F·'dl
+'F = ∇W
 W = Q·(V_B - V_A)   
   = Q·ΔV
   = ∫ F'·dl'
@@ -214,7 +216,7 @@ W = Q·(V_B - V_A)
 V(r') = V0 + Q / 4π ε0 r  
 V_AB = -V_BA
 --  Poisson
-∇²V = - q_v / ε0
+∇²V = - q_v / ε
 
 F_em = q(E+ ν×B)
 F_m = ∫ I dl' × B'
@@ -230,7 +232,7 @@ F1' = (μ·I1·I2/4π) ∫∫ dl1×dl2×ur'/r² ; r=r21
 --  La carga de un conductor se situa en la frontera del medio conductor q_vin = 0
 --  El campo electrico en el interior se anula Ein = 0
 --  El potencial en el interior es igual al de la superficie
--- En la superficie el campo electrico es normal a la superficie y modulo E = q_s / ε_ext
+--  En la superficie el campo electrico es normal a la superficie y modulo E = q_s / ε_ext
 ```
 #### Current Induction
 ```
@@ -243,7 +245,7 @@ R = length / σ_resistivity·Surf
 ##### Condensador
 ```Ada
 C = Q / V
-C = ε dS / dl    ; ∇·J' = 0
+C = ε S / d    ; ∇·J' = 0
 ```
 
 
@@ -384,7 +386,7 @@ Wh = ∫∫∫ wh dv
 Id = ∫ Jd ds 
    = ∫ Dº ds
 F' = q(E+ ν×B)
-
+∇²V = - q_v / ε
 
 -- Fasorial
 ∇·E = q_v/ε   
