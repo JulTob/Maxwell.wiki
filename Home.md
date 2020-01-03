@@ -418,13 +418,28 @@ emf = -dΦm/dt [V]
 -- momento dipolar magn
 'm = I·'s [A·m2]
 'M = χm 'H [A/m] --Imanacion
+'H = 'B/μ0  - 'M
+'H = 'B/μ
+
+'J = ∇×'H
+Ω(H) = I   -- ∮'H·'dl 
+
+
 µ = µ0 (1+ χm) 
+  µr = 1+ χm = µ/µ0
 -- χm : susceptibilidad magnetica
+---  Diamagnetico µr <= 1
+---  Paramagnetico µr >= 1
+--- Ferromagnetico  µr >> 1
+
+
 'Jsm = 'M × 'n -- COrriente superficial de magn
 'Jvm = ∇×'M  -- COrriente volum de magn
 
+
+
 -- Energia magnetostatica
-wh = µ H²/2 = 'B·'H/2
+wh = µ H²/2 = 'B·'H/2 =  B²/2µ 
 Wh = ∫∫∫ wh dv
 ```
 
