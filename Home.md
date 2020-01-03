@@ -67,31 +67,36 @@ J' = σ E'
 
 
 
-
-#### Fuerza de Coulomb
+# Electrostatica
+Fuerza de Coulomb
 ```Ada
-Fc' = k q·Q (^r10) / |r10'|**2
-Fc' = k q1·q2 (r1'-r0') / |r1'-r0'|**3
-k = 1/4π·ε
-k0 = 9E9 [Nm2/C2]
+Fc' = ^ur k q·Q / |r|**2
+Fc' = k q1·q2 (r'-r0') / |r'-r0'|**3
 ```
 
 
+Cte Electrica
+```Ada
+k = 1/4π·ε
+k0 = 9E9 [Nm2/C2]  -- EN el vacio
+```
 
 
 #### Electric Intensity
 ```Ada
 E    [V/m] = [N/C]
-E' = F'/q
+E' = Fc'/q
 E = V/dist
 E' = -∇V
 
-'dE = 'ur k dQ /r^2
+
+'dE = ê k dQ /r^2
   'E = k ∫ 'ur q_x/r^2  dx 
 
 --  de Punto
     dE' = [ q / 4π·ε0·r**2  ]·dr'
-    'E = 'ur = q / 4π·ε0·r**2
+    'E = 'ur q / 4π·ε0·r**2
+       = 'ur k q /r^2  
 
 --  de Hilo
     dE' = [ q_l / 2π·ε0·ρ  ]·dρ'
