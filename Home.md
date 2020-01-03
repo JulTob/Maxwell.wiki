@@ -8,22 +8,27 @@ q
 e⁻ = -1.6 E–19 [C]
 q_v = -e·N
 ```
+
+
+
 #### Velocidad de la Luz
 ```Ada
 c = 3E8 [m/s]
 c = 1/√ε0·µ0
 ```
+
+
+
+
 #### Permeabilidad del vacío
 ```Ada
 µ0 = 4πE–7 [H/m]  -- Henry/meter
 ```
+
 #### Permitividad del vacío
 ```Ada
 ε0 = 1/36π E–9  ≅8.854 E–12  [F/m] 
 ```
-
-
-
 
 
 
@@ -43,21 +48,13 @@ dQ = q_l dl = q_a da = q_v dv
 
 
 
-
-
-
 #### Corriente `[C/s=Amp]`
 ```Ada
 dq = I dt  
 I = dq/dt  = Q/t 
-I = ∫ 'J·'dA
+I = Ψ('J) 
+  = ∫ 'J·'dA = J·S
 ```
-
-
-
-
-
-
 
 
 
@@ -66,9 +63,12 @@ I = ∫ 'J·'dA
 ```Ada
 J' = I â
    = dI/ds un'
-   = q_v· ν'   -- νelocity
+
+'J = q_v 'ν  [A/m²]  -- νelocity
+
 -- Eq de Continuidad
 ∇·J' =  - ∂ q_v /∂t
+
 --  Conductividad
 J' = σ E'
 ```
@@ -100,20 +100,27 @@ E' = -∇V
 
 'dE = 'ur k dQ /r^2
   'E = k ∫ 'ur q_x/r^2  dx 
+
 --  de Punto
     dE' = [ q / 4π·ε0·r**2  ]·dr'
     'E = 'ur = q / 4π·ε0·r**2
+
 --  de Hilo
     dE' = [ q_l / 2π·ε0·ρ  ]·dρ'
     'E = 'uρ  q_l / 2π·ε0·ρ  
+
 --- E a la mediatriz de una carga lineal infinita
     'E = 2k q_l senα /r
+
 --- E campo en la mediatriz de una carga lineal infinita
     'E = 2k q_l / r
+
 --- Campo en el eje de un anillo de radio a
     'E = k Q x / (x²+a²)**(3/2)
+
 --- Campo en el eje de un disco de radio a
     'E = 2π k q_s ( 1-  x/ (x²+a²)**(1/2) )
+
 --- Campo en la vecindad de un plano infinito
     'E = 2π k q_s
     'E = 'un  q_s / 2·ε0  
@@ -123,13 +130,13 @@ E' = -∇V
 Ω(E) = ∮E'·dl' = 0 =  ∫ ∇×E' ·ds' 
 Φ(E) = ∮ E'·ds' 
 
---Electrostática EN el espacioLibre
+
+--  Electrostática EN el Espacio libre
   ∇×E' = 0  
   Ω(E) = 0
   -- Coulomb
   ∇·'E = q_v / ε
   Φ(E) = Q_in/ ε
-
 ```
 
 
@@ -139,14 +146,17 @@ E' = -∇V
 ```Ada
 D'    [C/m2]   -- Desplazamiento Electrico
     =ε E'  
+
 --  Permitividad del Medio
 ε = ε_0·ε_rel
+
 --  Flujo
 Φ(D) = Q_enc = ∮ D'·ds'
   -- Tma de Divergencia
   ∮ D'·ds' = ∫ ∇·D' dv
   Q = ∫ q_v dv
     ∇·D' = q_v
+
 --  Puntual
 D' = ur' · Q / 4π r²
 --  Lineal
@@ -166,6 +176,9 @@ P' = χe·ε0·E'
 
    
 ```
+
+
+
 
 #### Potencial Electrico y energia potencial electrostatica
 ```Ada
@@ -192,6 +205,7 @@ V = 'p·'ur k / r²
 -- Potencial desde el campo electrico
 V(A)-V(B) = V_AB 
    = -∫<B,A> E dr
+
 Energia_potencial = q V
 
 -- Energia Electrostatica
@@ -199,8 +213,6 @@ we = 'E·'D /2 = εE² /2 [J/m3]  -- Dnsidad
 We = ∫∫∫ we dvolm [J]
 We = C·V² /2 
 ```
-
-
 
 
 
@@ -218,7 +230,7 @@ V_AB = -V_BA
 --  Poisson
 ∇²V = - q_v / ε
 
-F_em = q(E+ ν×B)
+F_em = q(E+ ν×B) 
 F_m = ∫ I dl' × B'
 F1' = (μ·I1·I2/4π) ∫∫ dl1×dl2×ur'/r² ; r=r21
 ```
@@ -234,59 +246,113 @@ F1' = (μ·I1·I2/4π) ∫∫ dl1×dl2×ur'/r² ; r=r21
 --  El potencial en el interior es igual al de la superficie
 --  En la superficie el campo electrico es normal a la superficie y modulo E = q_s / ε_ext
 ```
+
+
+
+
 #### Current Induction
 ```
 u' = -er/m  ·E'
 ```
+
+
+
+
 ##### Resistencia de un conductor
 ```
+--  Resistencia
 R = length / σ_resistivity·Surf
+ = l / σS
+
+ = V/I
+ = -∫<L> 'E·'dl 
+ / ∫<S> 'J·'ds 
+ = -∫<L> 'E·'dl 
+ /  σ ∫<S> 'J·'ds 
+
+--  Conductance
+G = 1/R 
+
+-- Densidad de Potencia
+P = ∫<v>  'E·'J dv [W]
+  = I²R
 ```
+
+
+
+
 ##### Condensador
 ```Ada
 C = Q / V
+  = ∫<S> 'D·'ds
+   / -∫<L> 'E·'dl
+
 C = ε S / d    ; ∇·J' = 0
+ 
 ```
-
-
-
-
-
-
 
 
 
 
 #### Magnetic Intensity
 ```Ada
-H    [A/m]
---  Ampere
-∮H'·dl' = I_enc
--- Stokes
-I_enc = ∮H'·dl' = ∫ J' ds
+∇·'B = 0
 ∇×H' = J'
 
+H    [A/m]
+μ    [H/m]
+B    [T]
+
+B = μH
+
+Φ(B) = 0        -- ∮B'·ds'
+--  Ampere  -- Stokes
+Ω(H) = I_enc    -- ∮H'·dl' 
+     = ∫'J·'ds
+
+
+-- Potencial Vectorial Magnetico
+∇×A = B
+∇×∇×A = μJ     -- ∇(∇·A) - ∇²A 
+∇²A = -μJ      -- We set ∇(∇·A) = 0
+
+A' = (μ/4π) · I ∫ dl'/R
+   = (μ/4π) ·∫ J'/R dv  
+   --  B' = (μ/4π) · I ∮ ∇×(dl'/R) 
+   --  ∇×(dl'/R)  = dl'×ur' / R2
+
+-- Flujo Magnetico [Wb]
+Φ(B) = 0        -- ∫B'·ds' 
+Ψ(B) = Ω(A)     -- ∫∇×A'·ds' = ∮A'·dl' 
+
+
+
 -- Biot Savant
+H=∮<Loop>dH
 dH' = I dl'×uR' / 4π R²
-   = I dl'×R' / 4π R³
---  Hilo en R radial
+    = I dl'× R' / 4π R³
+
+-- Espira centrada en z
+H' = 'uz  μ·I r_esp² /2( z² + r_esp²)**(3/2)
+--  Hilo en el plano a R radial
 H' = uφ' I / 4π R [cos(α+) - cos(α-)]
 -- Hilo infinito
 H' = uφ' I / 2π R  
 --  Plano Inf
 H'  = κ'×R' /2
 
+
 --Torque = momento
 τ' = r' × F' = m'×B'
+
 -- Momento dipolar magnetico
 m = I·S_area·un'
+ 'A = μ 'm×'ur / 4π·r²
 
--- Potencial Vectorial Magnetico
-A' = (μ/4π) · I ∫ dl'/R
-B = (m·μ0/4π·r³) (2·cos(θ)ur' + senθ uθ'
+B = (m·μ0/4π·r³) (2·cos(θ)ur' + senθ uθ' )  --  Dipolo magnetico
 
-m' = χm·H'
 B = μH
+m' = χm·H'
 μr = 1+χm
 μ = μ0·μr
 
