@@ -1,31 +1,25 @@
 # Campos Electromagnéticos
 
 
-
-####   Carga  `[Coulomb] = [C]`
+ Carga  `[Coulomb] = [C]`
 ```Ada
 q 
 e⁻ = -1.6 E–19 [C]
 q_v = -e·N
 ```
 
-
-
-#### Velocidad de la Luz
+ Velocidad de la Luz
 ```Ada
 c = 3E8 [m/s]
 c = 1/√ε0·µ0
 ```
 
-
-
-
-#### Permeabilidad del vacío
+ Permeabilidad del vacío
 ```Ada
 µ0 = 4πE–7 [H/m]  -- Henry/meter
 ```
 
-#### Permitividad del vacío
+ Permitividad del vacío
 ```Ada
 ε0 = 1/36π E–9  ≅8.854 E–12  [F/m] 
 ```
@@ -34,21 +28,18 @@ c = 1/√ε0·µ0
 
 
 
-####   Densidad de Carga
-
-dq = ρ<sub>v</sub> dv
-   = ρ<sub>s</sub> ds 
-   = ρ<sub>ℓ</sub> dℓ
+ Densidad de Carga
 ```Ada
+dq = ρ_v dv
+   = ρ_s ds 
+   = ρ_ℓ dℓ
+
 𝑑𝑄 = 𝑞ₗ 𝑑𝑙 = 𝑞ₐ 𝑑𝑎 = 𝑞ᵥ 𝑑𝓋
 dQ = q_l dl = q_a da = q_v dv
  [C/m^x]
 ```
 
-
-
-
-#### Corriente `[C/s=Amp]`
+ Corriente `[C/s=Amp]`
 ```Ada
 dq = I dt  
 I = dq/dt  = Q/t 
@@ -56,10 +47,7 @@ I = Ψ('J)
   = ∫ 'J·'dA = J·S
 ```
 
-
-
-
-#### Current Density [A/m2]
+ Current Density [A/m2]
 ```Ada
 J' = I â
    = dI/ds un'
@@ -82,10 +70,10 @@ J' = σ E'
 
 #### Fuerza de Coulomb
 ```Ada
-Fc' = k q·Q ('r10^) / |r10'|**2
+Fc' = k q·Q (^r10) / |r10'|**2
 Fc' = k q1·q2 (r1'-r0') / |r1'-r0'|**3
 k = 1/4π·ε
-  = 9E9 [Nm2/C2]
+k0 = 9E9 [Nm2/C2]
 ```
 
 
@@ -294,7 +282,7 @@ C = ε S / d    ; ∇·J' = 0
 
 
 
-#### Magnetic Intensity
+#### Magnetic Intensity H and Density B
 ```Ada
 ∇·'B = 0
 ∇×H' = J'
