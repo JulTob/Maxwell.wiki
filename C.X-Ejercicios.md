@@ -17,8 +17,8 @@ Ez' (x,t) = 0.4 sen(3πE7(t-x/c) )
           = 0.4 cos(3πE7(t-x/c) - π/2 )
 -- ? --
 p = 0.4 / 0.4 = 1
-Dfase= - pi/2 
-Circular levogira
+Dfase= - pi/2 = -90º
+return "Circular levogira"
 ```
 ```Ada
 E(x,y) = [ (2-j)ûx - (2-j)ûy ] e(-jxy/sqrt(2))  [V/m]
