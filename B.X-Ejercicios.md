@@ -11,3 +11,17 @@ dp = 1 / sqrt(
    = 3.21[m/s]
 return "Sí, en este caso la velocidad del sonido es mayor a la de la señal en el medio."
 ```
+***
+```Ada
+--  Ejercicio de Clase
+Onda Plana E~ = E·ŷ
+frecuencia: 100[Mhz]
+Direccion de propagacion: + ^x 
+Modulo: E := 6E-3 [V/m]
+   begin
+χ = 2π/λ = ( 2π/c )·f = 2π/3
+~Ex = Ex e(-jkx) ŷ = 6 e(-j· 2π/3 ·x) E-3 ŷ
+~Ex_reflejada
+   = Ex e(+jkx) ŷ = 6 e(+j· 2π/3 ·x) E-3 ŷ
+'Ex('r,t) 
+   = Re{ ~E·e(-jωt)} = 6·cos(ωt- 2π·x/3)  E-3 ŷ
