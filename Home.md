@@ -135,8 +135,9 @@ Gauss:   dΦ(E) = E·d∂Vol = E·dArea = E cosφ dArea
   ∇×E' = 0  
   Ω(E) = 0
   -- Coulomb
-  ∇·'E = q_v / ε
-  Φ(E) = Q_in/ ε
+  ∇·'E = q_v / ε   ;   ∇·'D = q_v
+  Φ(E) = Q_in/ ε   ;   Φ(D) = Q
+             'D = ε 'E
 ```
 
 
@@ -311,7 +312,7 @@ C = ε S / d    ; ∇·J' = 0
 
 
 
-
+#Magnetostatics
 #### Magnetic Intensity H and Density B
 ```Ada
 ∇·'B = 0
@@ -415,10 +416,15 @@ B    [Tesla]
 'B = uz' n µ I 
 ```
 
+# Electrodinamica
 #### ΕM Force
 ```Ada
 Ε = -N dΦm/dt
 ∇×E ~= - dB/dt
+Ω(E) = -Ψ(Bº) = d(-Ψ(B))/dt
+V = Π(E) + Fem
+Fem =  -d(Ψ(B))/dt
+
 ∇×Em = ∇×(u'×B')
 ∇×E ~= - dB/dt + ∇×(u'×B')
 -- FUerza Electromotriz
@@ -427,8 +433,11 @@ emf = -dΦm/dt [V]
  Φm = ∫'B·'dA 
 
 -- Fuerza sobre una carga en campo EM
-'F = q('ν×'B) [N]
+'F = q('E+'ν×'B) [N]
 'dF = I('dl×'B)  --Sobre un diferencial de longitud con corriente
+
+-- Fuerza electromotriz cinetica
+Fem = Ω('ν×'B)·'dl
 ```
 
 #### Magnetizacion
