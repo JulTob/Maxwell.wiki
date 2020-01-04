@@ -524,7 +524,7 @@ Et,in=Et,out    Dn,in=Dn,out
 L_circunferencia = 2πr
 L_arco = θR
 A_circulo = πr²
-A_arco = θR/2
+A_arco = θr²/2
 V_esfera = 4πr³/3
 A_esfera = 4πr²
 V_cilindro = πr²h
@@ -550,11 +550,12 @@ h /| s
 
 sen θ = s/h
 cos θ = c/h
-tng θ  = s/c
+tng θ  = s/c  = senθ / cosθ
 
-csc θ = 1/senθ = h/s
+csc θ = 1/senθ = h/s 
+
 sec θ = 1/cosθ = h/c
-ctg θ = 1/tgθ  = c/s
+ctg θ = 1/tgθ  = c/s = cosθ/senθ = 1/tngθ
 h² = c² + s²
 cos²θ + sen²θ = 1
 
@@ -584,6 +585,8 @@ e(iA) = cosA + jsenA
 e(-iA)= cosA - jsenA
  cos A = (e(iA) + e(-iA)) /2
  sin A = (e(iA) - e(-iA))/2j
+ 2 cosA=e(𝓳A)+e(–𝓳A)    
+ 2𝓳 senA=e(𝓳A)–e(–𝓳A)
 
 senAsenB = ( cos(A-B) - cos(A+B) )/2
 cosAcosB = ( cos(A-B) + cos(A+B) )/2
