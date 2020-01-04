@@ -1,3 +1,13 @@
+9. Dónde es mayor el campo de visión (ángulo total) para un submarinista que desde el
+agua (índice de refracción es 1.33) mira de forma perpendicular hacia la superficie,   
+a) En el agua   
+**b) En el aire**   
+c) Es igual en ambos medios   
+d) No es posible tener campo de visión desde el agua pues todos los rayos se reflejan
+en la superficie    
+
+
+
 # Penetración de onda
 > Una capa de pintura de Plata tiene un grosor de   
 > `0.1mm`   
