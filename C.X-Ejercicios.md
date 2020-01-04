@@ -62,3 +62,41 @@ Eº(x,y) = [(2-j) ux - (2-j) uy] e(-j(x+y)/√2) [V/m]
  Δφ = 180º
 return Lineal
 ```
+```Ada
+E~(y,z)= (1+𝓳)(y+z)e(-𝓳20π(y-z))
+    Ec=C(       e1 +𝓅 e(𝓳Δφ) e2 ) 
+    𝓅=1    Δφ=0
+    Lineal
+
+```
+
+```Ada
+Ey(x,t)= 0,4 cos (3π107(t-x/c) )
+Ez(x,t)= 0,4 sen  (3π107(t-x/c) ) = 0,4 cos (3π107(t-x/c) –90º)
+Ec=C(       e1 +𝓅 e(𝓳Δφ) e2 ) 
+𝓅=1 Δφ=-90º  
+    Circular Levogira
+E~(z)= (√3+𝓳)x+2𝓳z)e(-𝓳20πz/3)
+    Ec=C(       𝓅 e(𝓳Δφ)  e1 +e2 ) 
+    𝓅=(√3+𝓳)/2𝓳=1∡2π/3     Δφ=2π/3
+    Elíptica Dextrógira
+E~(r)= E0 e(𝓳π)(x+𝓳y)e(-𝓳kz))
+    Ec=C(       e1 +𝓅 e(𝓳Δφ) e2 ) 
+    𝓅=1    Δφ=90º
+    Circular dextrogira
+E(r,t)= A[(x+y)cos(wt –1/√2 k(x-y)+π/4) + z cos(wt –1/√2 k(x-y)+π/4) ]
+    Ec=C(       e1 +𝓅 e(𝓳Δφ) e2 ) 
+    𝓅=1/2    Δφ=0º
+Lineal
+E(r,t)= A[(x+y)/√2cos(wt –1/√2 k(x-y)+π/4) + z sen(wt –1/√2 k(x-y)+π/4) ]
+    sen(wt –1/√2 k(x-y)+π/4)= cos(* +90º)= cos* · 1
+    Ec=C(       e1 +𝓅 e(𝓳Δφ) e2 ) 
+    𝓅=1    Δφ=90º
+Circular dextrogira
+E~(x,y)= ((2–𝓳)x–(2–𝓳)y)e(-𝓳(x+y)/√2)
+    Ec=C(       e1 +𝓅 e(𝓳Δφ) e2 ) 
+    𝓅=1    Δφ=180º
+    Lineal
+
+
+```
