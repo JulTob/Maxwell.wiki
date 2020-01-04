@@ -86,8 +86,9 @@ k0 = 9E9 [Nm2/C2]  -- EN el vacio
 ```Ada
 E    [V/m] = [N/C]
 E' = Fc'/q
-E = V/dist
+E = -V/dist
 E' = -∇V
+   = –dV/dr
 
 
 'dE = ê k dQ /r^2
@@ -102,8 +103,8 @@ E' = -∇V
     dE' = [ q_l / 2π·ε0·ρ  ]·dρ'
     'E = 'uρ  q_l / 2π·ε0·ρ  
 
---- E a la mediatriz de una carga lineal infinita
-    'E = 2k q_l senα /r
+--- E a la mediatriz de una carga lineal 
+    'E = r' 2k q_l senα /r
 
 --- E campo en la mediatriz de una carga lineal infinita
     'E = 2k q_l / r
@@ -122,6 +123,12 @@ E' = -∇V
 --  Stokes
 Ω(E) = ∮E'·dl' = 0 =  ∫ ∇×E' ·ds' 
 Φ(E) = ∮ E'·ds' 
+
+Electric Flux
+dΦE=E⋅d𝒜²      ΦE=q ε0 
+Gauss:   dΦ(E) = E·d∂Vol = E·dArea = E cosφ dArea     
+Φ(E)=Q/ε
+
 
 
 --  Electrostática EN el Espacio libre
@@ -144,7 +151,7 @@ D'    [C/m2]   -- Desplazamiento Electrico
 ε = ε_0·ε_rel
 
 --  Flujo
-Φ(D) = Q_enc = ∮ D'·ds'
+Φ(D) = Q_enc   -- = ∮ D'·ds'
   -- Tma de Divergencia
   ∮ D'·ds' = ∫ ∇·D' dv
   Q = ∫ q_v dv
@@ -175,8 +182,10 @@ P' = χe·ε0·E'
 
 #### Potencial Electrico y energia potencial electrostatica
 ```Ada
--- Potencial electrico de una carga puntual
+-- Potencial electrico , 
+
 'E = -∇V = -'grad(V)
+VAB=–∫<B,A> E·dℓ
 ---- Campo escalar continuo
 ---- E va de potenciales mayores a menores
 
@@ -202,9 +211,12 @@ V(A)-V(B) = V_AB
 Energia_potencial = q V
 
 -- Energia Electrostatica
-we = 'E·'D /2 = εE² /2 [J/m3]  -- Dnsidad
-We = ∫∫∫ we dvolm [J]
+we = 'E·'D /2 = εE² /2 [J/m3]  -- Densidad de @
+We = ∫∫∫ we dv [J]
 We = C·V² /2 
+
+-- Energia Potencial 
+dE_p= K Q dq /r  = Q dV
 ```
 
 
@@ -212,6 +224,15 @@ We = C·V² /2
 
 #### Electric Work 
 ```Ada
+-- Work  
+F_q= –∇·W_e
+-- The elementary work dW that is done by the electric field E in moving a charge q by a displacement dl under the influence of the force Fe is equal
+ dW = 'F_e⋅'dℓ  = q 'E⋅'dℓ  =  q_v V dʋ³ / 2  =  ∇·'D·Volt dʋ³ / 2  =  D·E dʋ³ / 2  =  εE2 dʋ³ / 2
+Work to move charge from p1 to p2
+  W/q = - ∫<p1,p2>E⋅dℓ    [J/C o Volt    = ∫p1p2  ∇V⋅dℓ     =V2–V1 
+ W1,2= K·Q q (1/r2−1/r1)    =q(K·Q/r2−K·Q/r1)    =q(ɸ2−ɸ1)    =q(V2–V1 )    =U2− U1
+
+
 dW = 'F·'dl
 'F = ∇W
 W = Q·(V_B - V_A)   
@@ -226,6 +247,9 @@ V_AB = -V_BA
 F_em = q(E+ ν×B) 
 F_m = ∫ I dl' × B'
 F1' = (μ·I1·I2/4π) ∫∫ dl1×dl2×ur'/r² ; r=r21
+
+Electric Potential
+ɸ = K·Q/r    ɸ∞ = 0        W_1,∞= qɸ_1 = U1 = q E r    W∞1 = − W1∞     E = V/d
 ```
 
 
@@ -234,6 +258,7 @@ F1' = (μ·I1·I2/4π) ∫∫ dl1×dl2×ur'/r² ; r=r21
 
 #### Conductores
 ```Ada
+qsuperficial=∀q    Esuperficial=qs/ε normal a la superficie     Einterior=0
 --  La carga de un conductor se situa en la frontera del medio conductor q_vin = 0
 --  El campo electrico en el interior se anula Ein = 0
 --  El potencial en el interior es igual al de la superficie
@@ -477,6 +502,8 @@ F' = q(E+ ν×B)
 'n×('E1 - 'E2) = 0
 'n·('B1 - 'B2) = 0
 'n×('H1 - 'H2) = 'Js
+
+Et,in=Et,out    Dn,in=Dn,out
 ```
 
 
