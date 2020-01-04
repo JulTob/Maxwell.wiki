@@ -20,8 +20,19 @@ Direccion de propagacion: + ^x
 Modulo: E := 6E-3 [V/m]
    begin
 χ = 2π/λ = ( 2π/c )·f = 2π/3
-~Ex = Ex e(-jkx) ŷ = 6 e(-j· 2π/3 ·x) E-3 ŷ
-~Ex_reflejada
+~Ex -- ?
+   = Ex e(-jkx) ŷ = 6 e(-j· 2π/3 ·x) E-3 ŷ
+~Ex_reflejada  -- ?
    = Ex e(+jkx) ŷ = 6 e(+j· 2π/3 ·x) E-3 ŷ
-'Ex('r,t) 
+'Ex('r,t)  -- ?
    = Re{ ~E·e(-jωt)} = 6·cos(ωt- 2π·x/3)  E-3 ŷ
+-- Total  E
+E  = Ei + Er = 2j·6E-3·sen(2π·x/3);
+H  -- ?
+  := ^k/η × 'Ei = (1/120π)·6E-3 · e(-j·2π·x/3) ẑ
+S -- ?
+ := 'E×'H  -- Vector de Poynting
+ <S> = (1/2) * Re{'E×'H * }  -- Energia
+
+
+```
