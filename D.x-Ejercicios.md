@@ -1,5 +1,5 @@
 ### 1. En que dirección se propaga la onda correspondiente al campo:
-´´´Ada
+```Ada
 E := -2j E0 sen(Kz) 'uy 
 begin
 dt(E) = 0
