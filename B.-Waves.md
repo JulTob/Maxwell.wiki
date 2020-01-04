@@ -5,6 +5,7 @@ Periodo
 T = 2π / ω
 
 Longitud de onda
+---  Para que una onda vea un objeto las dimensiones del objeto deben de ser mayores a λ
 λ = v · T
   = 2π /β 
 
