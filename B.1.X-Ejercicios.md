@@ -6,6 +6,16 @@ c) Es igual en ambos medios
 d) No es posible tener campo de visión desde el agua pues todos los rayos se reflejan
 en la superficie    
 
+10. En una interfaz entre el aire (n = 1) y un vidrio (n = 1,5)...   
+a) Existe un ángulo de Brewster y un ángulo crítico en ambos sentidos.   
+b) Solo existe ángulo de Brewster en un sentido pero ángulo crítico en ambos
+sentidos.   
+c) Hay ángulo de Brewster en ambos sentidos pero solo hay ángulo crítico
+cuando la onda incide desde el lado del aire.   
+**d) Hay ángulo de Brewster en ambos sentidos pero solo hay ángulo crítico**
+**cuando la onda incide desde el lado del vidrio.**   
+
+
 
 
 # Penetración de onda
