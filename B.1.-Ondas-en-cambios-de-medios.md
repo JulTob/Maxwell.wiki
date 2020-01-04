@@ -128,3 +128,6 @@ Angulo en el que ya no hay reflexion, solo transmision
 ```Matlab
 θ_Brew = arctan( n2/n1)
 ```
+
+## Profundidad de penetracion 
+𝛅 = 1/ √(πƒµσ)
