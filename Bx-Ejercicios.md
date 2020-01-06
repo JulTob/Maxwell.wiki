@@ -45,3 +45,12 @@ H’= 10 sen (𝛽x + 𝜔t) [z›
 𝛽=𝜔√με =2𝜋𝑓/c √(μr εr)
 
 ```
+
+
+***
+### p1.E6
+Si tuviera que utilizar una onda EM para transmitir la mayor cantidad de información posible ¿Cuál elegirías?   
+1. Onda cero 98.0 MHz.
+2. Onda de TV VHF 00 MHz
+3. Haz de láser rojo.
+1. **Haz láser azul.**
