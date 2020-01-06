@@ -21,7 +21,12 @@ f_c = ( 1 / 2√με )
 λC = 2π / h
    = 0.0183 [m]
 ```
-#### Guia de onda rectangular
+
+
+
+
+
+### Guia de onda rectangular
 ```Ada
 Medio => Aire;
 a => 5 cm = 0.05 [m]
@@ -73,5 +78,44 @@ P_ent = (-1/2) *
         · √(1 - (3/4.5)² )
 >> E0 = 444_283 V/m
 
+```
+
+
+
+
+
+
+### T7.X3
+```Ada
+--  Banda de utilización
+σ := 6.17E7
+a := 0.86 mm
+b := 0.43 mm
+
+-- Solo se propaga en el modo dominante => Monomodal a>b
+--  El modo dominante de una guía rectangular es el TE10, el superior es el TE01
+
+fc
+   := ( 1 / 2π √με) 
+    * √( (m/a)² + (n/b)² ;
+fc_TE10 
+   := ( 1 / 2π √μºεº) 
+      * √( (1/a)² + (0/b)² ;
+    := 1.74E11 ; 
+fc_TE01 
+   := ( 1 / 2π √μºεº) ;
+    :=   3.48E11 ; 
+```
+
+ 
+
+### T7.X4
+```Ada
+--   Guia cuadrada axa :{x,y}
+E_z 
+   := sen( x· m·π/a)
+        * sen( y· n·π/a)
+    + C· sen( y· n·π/a)
+        * sen( y· m·π/a)
 
 ```
