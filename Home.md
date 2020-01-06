@@ -597,3 +597,83 @@ senA - senB = 2 cos( (A+B)/2 ) sen( (A-B) /2 )
 cosA + cosB = 2 cos( (A+B)/2 ) cos( (A-B) /2 )
 cosA - cosB = 2 sen( (A+B)/2 ) sen( (A-B) /2 )
 ```
+
+### Vactorial algebra
+```Ada
+
+P'  
+  = x·ux + y·uy + z·uz
+  = ρ·uρ + φ·uφ + z·uz
+  = r·ur + θ·uθ + φ·uφ
+
+
+ Diferencial de linea  
+dl'
+   = dx·ux + 𝑑y·uy + dz·uz = (dx,dy,dz)
+   = (dρ, ρ·dφ, dz)
+   = (dr, r·dθ, r·sin(θ)·dφ )
+
+ Diferencial de superficie  
+
+dS  
+   = us · (dydz,dxdz,dxdy)
+   = us · (ρ·dφ·dz, dρ·d𝑧, ρ·dφ·dz)
+   = us · (r²·sinθ·dθ·dφ, r·sinθ·dφ·dr, r·dr·dθ )
+
+ Diferencial de volumen  
+dv
+   =  dxdydz
+   =  ρ·dρ·dφ·dz
+   =  r²·sinθ·d𝑟·dθ·dφ
+
+ Cambio de coordenadas
+
+[Vx]    [ cos(φ), -sen(φ), 0]*[Vρ]
+[Vy]  = [ sen(φ),  cos(φ), 0]*[Vφ]
+[Vz]    [ 0,       0,      1]*[Vz]
+
+[Vρ]    [  cos(φ),  sen(φ), 0]*[Vx]
+[Vφ]  = [ -sen(φ),  cos(φ), 0]*[Vy]
+[Vz]    [  0,       0,      1]*[Vz]
+
+[Vρ]    [ sen(θ),  cos(θ),  0]*[Vr]
+[Vφ]  = [      0,       0,  1]*[Vθ]
+[Vz]    [ cos(θ),  -sen(θ), 0]*[Vφ]
+
+[Vr]    [  sen(θ), 0,  cos(θ)]*[Vρ]
+[Vθ]  = [  cos(θ), 0, -sen(θ)]*[Vφ]
+[Vφ]    [  0,      1,       0]*[Vz]
+
+[Vx]    [ sen(θ)cos(φ),  cos(θ)cos(φ),  -sin(φ)]*[Vr]
+[Vy]  = [ sen(θ)sen(φ),  cos(θ)sen(φ),   cos(φ)]*[Vθ]
+[Vz]    [       cos(θ),       -sen(θ),        0]*[Vφ]
+
+[Vr]    [ sen(θ)cos(φ),  sen(θ)sen(φ),   cos(θ)]*[Vx]
+[Vθ]  = [-cos(θ)cos(φ),  cos(θ)sen(φ),  -sen(θ)]*[Vy]
+[Vφ]    [      -sen(φ),        cos(φ),        0]*[Vz]
+
+ur =  cosθ·uz + sinθ·uρ   
+uθ = -sinθ·uz + cosθ·uρ
+uρ =  cosθ·uθ + sinθ·ur 
+   =  cosφ·ux + sinφ·uy 
+uφ = -sinφ·ux + cosφ·uy
+ux =  cosφ·uρ - sinφ·uφ 
+uy =  sinφ·uρ + cosφ·uφ 
+uz =  cosθ·ur - sinθ·uφ 
+
+ x = ρ·cosφ
+ y = ρ·sinφ
+ z = r·cosθ     
+ ρ = r·sinθ  = √(x²+y²)
+ θ = cos⁻¹(z/r) =  arcos(z/r)
+ φ = tg⁻¹(y/x)  =  arctg(y/x)  = x ∡ y 
+ r = |(x,y,z)|  =  √(x²+y²+z²) = √(ρ²+𝑧²)
+
+d' = p1' - p0'   
+d  = |p1' - p0'|    
+d² = |p1' - p0'|² 
+   = (x1-x0)² + (y1-y0)² + (z1-z0)²
+   =  ρ1² + ρ0² -2·ρ0·ρ1·cos(φ1-φ0) + (z1-z0)²
+    = r1² + r0² - 2·r1·r0·cos(θ1)cos(00) - 2·r1·r0·sen(θ1)sen(00)cos(φ1-φ0)
+
+```
