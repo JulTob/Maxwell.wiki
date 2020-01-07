@@ -1,62 +1,34 @@
 # Campos Electromagnéticos
 
-Carga  `[Coulomb] = [C]`
+###  Carga  `[Coulomb] = [C]`
 ```Ada
 q 
 e⁻ = -1.6 E–19 [C]
-q_v = -e·N
+q_v = -e⁻·N
+  ---   Densidad de Carga   [C/m^x]
+  dq = dQ = ρ_v dv  = ρ_s ds = ρ_l dl = q_l dl = q_a da = q_v dv
 ```
 
- Velocidad de la Luz
+###  Velocidad de la Luz
 ```Ada
 c = 3E8 [m/s]
 c = 1/√ε0·µ0
+  ---   Permeabilidad del vacío
+  µ0 = 4πE–7 [H/m]  -- Henry/meter
+  ---   Permitividad del vacío
+  ε0 = 1/36π E–9  ≅8.854 E–12  [F/m] 
 ```
 
- Permeabilidad del vacío
-```Ada
-µ0 = 4πE–7 [H/m]  -- Henry/meter
-```
-
- Permitividad del vacío
-```Ada
-ε0 = 1/36π E–9  ≅8.854 E–12  [F/m] 
-```
-
-
-
-
-
- Densidad de Carga
-```Ada
-dq = ρ_v dv
-   = ρ_s ds 
-   = ρ_l dl
-
-dQ = q_l dl = q_a da = q_v dv
- [C/m^x]
-```
-
- Corriente `[C/s=Amp]`
+###   Corriente `[C/s=Amp]`
 ```Ada
 dq = I dt  
-I = dq/dt  = Q/t 
-I = Ψ('J) 
-  = ∫ 'J·'dA = J·S
-```
-
- Current Density [A/m2]
-```Ada
-J' = I â
-   = dI/ds un'
-
-'J = q_v 'ν  [A/m²]  -- νelocity
-
--- Eq de Continuidad
-∇·J' =  - ∂ q_v /∂t
-
---  Conductividad
-J' = σ E'
+I =  dq/dt   = Q/t   =  Ψ('J)   = ∫ 'J·'dA = J·S
+---   Current Density [A/m2]
+J' = I â   = dI/ds un'  = q_v 'ν  [A/m²]  -- 'ν :νelocity
+  -- Eq de Continuidad 
+  ∇·J' =  - ∂ q_v /∂t
+  --  Conductividad
+  J' = σ E'
 ```
 
 
@@ -66,102 +38,70 @@ J' = σ E'
 
 
 # Electrostatica
-Fuerza de Coulomb
 ```Ada
-Fc' = ^ur k q·Q / |r|**2
-Fc' = k q1·q2 (r'-r0') / |r'-r0'|**3
-```
+--  Fuerza de Coulomb
+Fc' =  'ur k q·Q / |r|**2   =   k q1·q2 (r'-r0') / |r'-r0'|**3
+--  Cte Electrica
+k = 1 / 4π·ε
+   k0 = 9E9 [Nm2/C2]  -- En el vacio
 
-
-Cte Electrica
-```Ada
-k = 1/4π·ε
-k0 = 9E9 [Nm2/C2]  -- EN el vacio
-```
-
-
-#### Electric Intensity
-```Ada
-E    [V/m] = [N/C]
-E' = Fc'/q
+-- Electric Intensity     [V/m] = [N/C] 
+E' = Fc'/q  = -∇V   = –dV/dr
 E = -V/dist
-E' = -∇V
-   = –dV/dr
 
-
-'dE = ê k dQ /r^2
-  'E = k ∫ 'ur q_x/r^2  dx 
-
---  de Punto
-    dE' = [ q / 4π·ε0·r**2  ]·dr'
-    'E = 'ur q / 4π·ε0·r**2
-       = 'ur k q /r^2  
-
---  de Hilo
-    dE' = [ q_l / 2π·ε0·ρ  ]·dρ'
-    'E = 'uρ  q_l / 2π·ε0·ρ  
-
---- E a la mediatriz de una carga lineal 
+---  Calculo de Campos E
+  'dE = ê k dQ /r^2  >>>  'E = k ∫ 'ur q_x / r^2  dx 
+  ----  de Punto
+   dE' = [ q / 4π·ε0·r**2  ]·dr'  >>> 'E = 'ur q / 4π·ε0·r**2   = 'ur k q /r^2  
+  ----  de Hilo
+    dE' = [ q_l / 2π·ε0·ρ  ]·dρ'  >>> 'E = 'uρ  q_l / 2π·ε0·ρ  
+  ---- E a la mediatriz de una carga lineal 
     'E = r' 2k q_l senα /r
-
---- E campo en la mediatriz de una carga lineal infinita
+  ---- E campo en la mediatriz de una carga lineal infinita
     'E = 2k q_l / r
-
---- Campo en el eje de un anillo de radio a
+  ---- Campo en el eje de un anillo de radio a
     'E = k Q x / (x²+a²)**(3/2)
-
---- Campo en el eje de un disco de radio a
+  ---- Campo en el eje de un disco de radio a
     'E = 2π k q_s ( 1-  x/ (x²+a²)**(1/2) )
-
---- Campo en la vecindad de un plano infinito
-    'E = 2π k q_s
-    'E = 'un  q_s / 2·ε0  
+  ---- Campo en la vecindad de un plano infinito
+    'E = 2π k q_s  =  'un  q_s / 2·ε0  
  
-
---  Stokes
-Ω(E) = ∮E'·dl' = 0 =  ∫ ∇×E' ·ds' 
-Φ(E) = ∮ E'·ds' 
-
-Electric Flux
-Φ(E)=q ε0 
-Gauss:   dΦ(E) = 'E·d'∂Vol = 'E·'dArea = E cosφ dArea     
-Φ(E)=Q/ε
-
-
-
 --  Electrostática EN el Espacio libre
+---  Stokes
+Ω(E) = ∮E'·dl' = 0 =  ∫ ∇×E' ·ds' 
   ∇×E' = 0  
   Ω(E) = 0
+---  Electric Flux
+Φ(E) = ∮ E'·ds' = q ε0 
+---  Gauss
+dΦ(E) = 'E·d'∂Vol = 'E·'dArea = E cosφ dArea     
+Φ(E)  =  Q/ε
+
   -- Coulomb
   ∇·'E = q_v / ε   ;   ∇·'D = q_v
   Φ(E) = Q_in/ ε   ;   Φ(D) = Q
              'D = ε 'E
-```
 
-
-
-#### Electric Density
-> in materials
-```Ada
-D'    [C/m2]   -- Desplazamiento Electrico
-    =ε E'  
-
---  Permitividad del Medio
-ε = ε_0·ε_rel
+--> in materials
+-- Desplazamiento Electrico  [C/m2]   
+D' =  ε E'  
+  --  Permitividad del Medio
+  ε = ε_0·ε_rel
 
 --  Flujo
-Φ(D) = Q_enc   -- = ∮ D'·ds'
-  -- Tma de Divergencia
-  ∮ D'·ds' = ∫ ∇·D' dv
-  Q = ∫ q_v dv
+Φ(D)   =   Q_enc   =    ∮ D'·ds'
+
+-- Tma de Divergencia
+∮ D'·ds'   =   ∫ ∇·D' dv
+    Q = ∫ q_v dv
     ∇·D' = q_v
 
---  Puntual
-D' = ur' · Q / 4π r²
---  Lineal
-D' = uR' · q_l / 2π R
---  Planal
-D' = ud' · q_s / 2
+  --  Puntual
+    D' = ur' · Q / 4π r²
+  --  Lineal
+    D' = uR' · q_l / 2π R
+  --  Planal
+    D' = ud' · q_s / 2
 
 -- Momento dipolar electrico
 p' = q·'d
@@ -172,7 +112,6 @@ P' = χe·ε0·E'
   q_pv = -∇·P'  --  Volumetrica
   Q_ps =  ∫ q_ps ds;  Q_pv =  ∫ q_pv dv; 
   Q = Q_ps + Q_pv = 0
-
    
 ```
 
@@ -182,12 +121,10 @@ P' = χe·ε0·E'
 #### Potencial Electrico y energia potencial electrostatica
 ```Ada
 -- Potencial electrico , 
-
-'E = -∇V = -'grad(V)
-   = -dV/dr
-VAB=–∫<B,A> 'E·'dl
----- Campo escalar continuo
----- E va de potenciales mayores a menores
+'E   =   -∇V   =   -'grad(V)   =   -dV/dr
+V_AB   =   – ∫<B,A> 'E·'dl
+  ---- Campo escalar continuo
+  ---- E va de potenciales mayores a menores
 
 V = ∑Vi --Superposicion
 
@@ -226,7 +163,7 @@ dE_p= K Q dq /r  = Q dV
 ```Ada
 -- Work  
 F_q= –∇·W_e
--- The elementary work dW that is done by the electric field E in moving a charge q by a displacement dl under the influence of the force Fe is equal
+  -- The elementary work dW that is done by the electric field E in moving a charge q by a displacement dl under the influence of the force Fe is equal
  dW = 'F_e⋅'dl  = q 'E⋅'dl  =  q_v V dʋ³ / 2  =  ∇·'D·Volt dʋ³ / 2  =  'D·'E dʋ³ / 2  =  εE2 dʋ³ / 2
 --   Work to move charge from p1 to p2
   W/q = - ∫<p1,p2>'E⋅'dl    [J/C o Volt]    = ∫p1p2  ∇V⋅dℓ     =V2–V1 
@@ -301,12 +238,9 @@ P = ∫<v>  'E·'J dv [W]
 
 ##### Condensador
 ```Ada
-C = Q / V
-  = ∫<S> 'D·'ds
-   / -∫<L> 'E·'dl
-
-C = ε S / d    ; ∇·J' = 0
- 
+C   =   Q / V   =   ∫<S> 'D·'ds / -∫<L> 'E·'dl
+  C = ε S / d    ; ∇·J' = 0
+ Energia Almacenada: WE  =  C·V**2 /2  =   Q**2/C·2   =   Q*V/2
 ```
 
 
