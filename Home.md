@@ -7,6 +7,9 @@ e⁻ = -1.6 E–19 [C]
 q_v = -e⁻·N
   ---   Densidad de Carga   [C/m^x]
   dq = dQ = ρ_v dv  = ρ_s ds = ρ_l dl = q_l dl = q_a da = q_v dv
+
+ʋ¹: velocidad de electrones    𝓈²: superficie corte que atraviesa    𝓉: tiempo Nq: Número de cargas     𝟈: dens. carga libre (de moverse)    𝞼: Conductividad
+
 ```
 
 ###  Velocidad de la Luz
@@ -23,12 +26,19 @@ c = 1/√ε0·µ0
 ```Ada
 dq = I dt  
 I =  dq/dt   = Q/t   =  Ψ('J)   = ∫ 'J·'dA = J·S
+  = Nq qe-  'ʋ¹·'𝓈²     
 ---   Current Density [A/m2]
 J' = I â   = dI/ds un'  = q_v 'ν  [A/m²]  -- 'ν :νelocity
+J = I 𝒜² = Nq  qe-  ʋ¹     = 𝟈 ʋ¹    = 𝞼 E            –∇·J= d𝟈/d𝓉   [A/m3]
   -- Eq de Continuidad 
   ∇·J' =  - ∂ q_v /∂t
   --  Conductividad
   J' = σ E'
+--  Densidad superficial de corriente
+ 𝒿 = I  / L    L    = d I /dℓ  ℓ 
+--  Corrientes estacionarias 
+∇·J= 0     ∮∂𝒱³ J ⋅d𝒶²=0        ∇ × E = 0    ∮∂𝒜²  E⋅dℓ =0
+
 ```
 
 
@@ -83,10 +93,14 @@ dΦ(E) = 'E·d'∂Vol = 'E·'dArea = E cosφ dArea
              'D = ε 'E
 
 --> in materials
+--Polarización: 
+'P= 𝜒 'E =  'D – ε0 'E = ε0(εr–1) 'E
+
 -- Desplazamiento Electrico  [C/m2]   
-D' =  ε E'  
+D' =  ε E'    =  P+ε0 E
   --  Permitividad del Medio
   ε = ε_0·ε_rel
+  𝜒=ε–ε0       𝜒r=𝜒/ε0=εr–1
 
 --  Flujo
 Φ(D)   =   Q_enc   =    ∮ D'·ds'
@@ -113,6 +127,19 @@ P' = χe·ε0·E'
   Q_ps =  ∫ q_ps ds;  Q_pv =  ∫ q_pv dv; 
   Q = Q_ps + Q_pv = 0
    
+-- Electric Field in Medium
+E0: Initial Electric field        
+  E0 =causa> E_reactivo      
+  E0 –> E_total    
+  E = E0 + E_reactivo
+--- En conductores
+E_reactivo = – E0 => E  = 0
+--- En Materiales 
+ εr = E0 / E        ε = εr ε0      E_tangencial = en ambos medios      ( 'D2 – 'D1 ) · '𝒶² = - qs
+Eout * sen( θout) = Ein * sen( θin)        
+εout *  Eout * cos( θout) = εin * Ein * cos( θin)
+  tan( θout ) /  tan( θin )  = εout / εin
+
 ```
 
 
@@ -225,12 +252,19 @@ R = length / σ_resistivity·Surf
  = -∫<L> 'E·'dl 
  /  σ ∫<S> 'J·'ds 
 
+Flujo en alambre
+J dʋ³ = J 𝒮 dℓ = Idℓ
+
+
+Displacement current
+  when a current flows in the circuit, a magnetic field is generated between the capacitor plates
+𝒿ds=∂D/∂t.
+
 --  Conductance
 G = 1/R 
 
 -- Densidad de Potencia
-P = ∫<v>  'E·'J dv [W]
-  = I²R
+P = ∫<v>  'E·'J dv [W]  = I²R   = V·I
 ```
 
 
@@ -241,6 +275,11 @@ P = ∫<v>  'E·'J dv [W]
 C   =   Q / V   =   ∫<S> 'D·'ds / -∫<L> 'E·'dl
   C = ε S / d    ; ∇·J' = 0
  Energia Almacenada: WE  =  C·V**2 /2  =   Q**2/C·2   =   Q*V/2
+-- Condensador cambiado:
+C=Q/V=εSurf/dist=εrC0    
+Q1=Q2 := V2=V1/εr , E2=E1/εr 
+V2=V1 :=εrQ1=Q2 , V2=V1  
+
 ```
 
 
@@ -248,10 +287,8 @@ C   =   Q / V   =   ∫<S> 'D·'ds / -∫<L> 'E·'dl
 #Magnetostatics
 #### Magnetic Intensity H and Density B
 ```Ada
-∇·'B = 0
-∇×H' = J'
-
-H    [A/m]
+∇·'B = 0   ∇×H' = J'
+H    [A/m]   
 μ    [H/m]
 B    [T]
 
@@ -352,6 +389,9 @@ B    [Tesla]
 # Electrodinamica
 #### ΕM Force
 ```Ada
+--  Lorentz: 
+F= Q( E +𝓋el×B )
+
 Ε = -N dΦm/dt
 ∇×E ~= - dB/dt
 Ω(E) = -Ψ(Bº) = d(-Ψ(B))/dt
