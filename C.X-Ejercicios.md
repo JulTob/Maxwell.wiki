@@ -20,6 +20,8 @@ p = 0.4 / 0.4 = 1
 Dfase= - pi/2 = -90º
 return "Circular levogira"
 ```
+
+
 ```Ada
 E(x,y) = [ (2-j)ûx - (2-j)ûy ] e(-jxy/sqrt(2))  [V/m]
 -- C(ê1 + p{Δφ}ê2)
@@ -28,6 +30,8 @@ E(x,y) = [ (2-j)ûx - (2-j)ûy ] e(-jxy/sqrt(2))  [V/m]
   Δφ = π
 return Lineal Dextrogira
 ```
+
+
 ```Ada
 E(y,z) =(1+j) [ ûy + ûz ] e(-j20·pi·(y-z))  [V/m]
 -- C(ê1 + p{Δφ}ê2)
@@ -35,6 +39,8 @@ E(y,z) =(1+j) [ ûy + ûz ] e(-j20·pi·(y-z))  [V/m]
   Δφ = 0
 return Lineal Dextrogira
 ```
+
+
 ```Ada
 E(y,z) = [(√3+j)  ûx + 2j·ûy ] e(-j20·pi·(z/3))  [V/m]
 -- C(ê1 + p{Δφ}ê2)
@@ -42,6 +48,8 @@ E(y,z) = [(√3+j)  ûx + 2j·ûy ] e(-j20·pi·(z/3))  [V/m]
   Δφ = 30º = 2π/3
 return "eliptica dextrogira"
 ```
+
+
 ```Ada
 E(y,z) = [(2{30º}  ûx + 2{π/2}·ûy ] e(-j20·pi·(z/3))  [V/m]
 -- C(ê1 + p{Δφ}ê2)
@@ -49,24 +57,32 @@ E(y,z) = [(2{30º}  ûx + 2{π/2}·ûy ] e(-j20·pi·(z/3))  [V/m]
   Δφ = 60º
 return circular dextrogira
 ```
+
+
 ```Ada
 Eº(z,t) = 3·sen(ωt-βz)·6·sen(ωt-βz+75º) [V/m]
  p = 6/3 = 2
  Δφ = 75º
  return Eliptica
 ```
+
+
 ```Ada
 Eº(y,z) = (1+j)(uy+uz)e·(-j20π(y-z) [V/m]
  p = 1
  Δφ = 0
 return Lineal
 ```
+
+
 ```Ada
 Eº(x,y) = [(2-j) ux - (2-j) uy] e(-j(x+y)/√2) [V/m]
  p = 1
  Δφ = 180º
 return Lineal
 ```
+
+
 ```Ada
 E~(y,z)= (1+𝓳)(y+z)e(-𝓳20π(y-z))
     Ec=C(       e1 +𝓅 e(𝓳Δφ) e2 ) 
@@ -86,22 +102,24 @@ E~(z)= (√3+𝓳)x+2𝓳z)e(-𝓳20πz/3)
     𝓅=(√3+𝓳)/2𝓳=1∡2π/3     Δφ=2π/3
     Elíptica Dextrógira
 E~(r)= E0 e(𝓳π)(x+𝓳y)e(-𝓳kz))
-    Ec=C(       e1 +𝓅 e(𝓳Δφ) e2 ) 
+    Ec=C(       ê1 +𝓅 e(𝓳Δφ) ê2 ) 
     𝓅=1    Δφ=90º
     Circular dextrogira
-E(r,t)= A[(x+y)cos(wt –1/√2 k(x-y)+π/4) + z cos(wt –1/√2 k(x-y)+π/4) ]
-    Ec=C(       e1 +𝓅 e(𝓳Δφ) e2 ) 
+E(r,t)= A[('x+'y)·cos(wt –1/√2 k(x-y)+π/4) + 'z cos(wt –1/√2 k(x-y)+π/4) ]
+    Ec=C(       ê1 +𝓅 e(𝓳Δφ) ê2 ) 
     𝓅=1/2    Δφ=0º
-Lineal
+return "Lineal"
+
 E(r,t)= A[(x+y)/√2cos(wt –1/√2 k(x-y)+π/4) + z sen(wt –1/√2 k(x-y)+π/4) ]
     sen(wt –1/√2 k(x-y)+π/4)= cos(* +90º)= cos* · 1
-    Ec=C(       e1 +𝓅 e(𝓳Δφ) e2 ) 
+    Ec=C(       ê1 +𝓅 e(𝓳Δφ) ê2 ) 
     𝓅=1    Δφ=90º
-Circular dextrogira
-E~(x,y)= ((2–𝓳)x–(2–𝓳)y)e(-𝓳(x+y)/√2)
-    Ec=C(       e1 +𝓅 e(𝓳Δφ) e2 ) 
+return "Circular dextrogira";
+
+E~(x,y)= ((2–𝓳)·'ux–(2–𝓳)·'uy)e(-𝓳(x+y)/√2)
+    Ec=C(       ê1 +𝓅 e(𝓳Δφ) ê2 ) 
     𝓅=1    Δφ=180º
-    Lineal
+return    "Lineal";
 
 
 ```
