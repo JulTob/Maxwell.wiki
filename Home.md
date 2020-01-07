@@ -1,7 +1,6 @@
 # Campos Electromagnéticos
 
-
- Carga  `[Coulomb] = [C]`
+Carga  `[Coulomb] = [C]`
 ```Ada
 q 
 e⁻ = -1.6 E–19 [C]
@@ -32,9 +31,8 @@ c = 1/√ε0·µ0
 ```Ada
 dq = ρ_v dv
    = ρ_s ds 
-   = ρ_ℓ dℓ
+   = ρ_l dl
 
-𝑑𝑄 = 𝑞ₗ 𝑑𝑙 = 𝑞ₐ 𝑑𝑎 = 𝑞ᵥ 𝑑𝓋
 dQ = q_l dl = q_a da = q_v dv
  [C/m^x]
 ```
@@ -125,8 +123,8 @@ E' = -∇V
 Φ(E) = ∮ E'·ds' 
 
 Electric Flux
-dΦE=E⋅d𝒜²      ΦE=q ε0 
-Gauss:   dΦ(E) = E·d∂Vol = E·dArea = E cosφ dArea     
+Φ(E)=q ε0 
+Gauss:   dΦ(E) = 'E·d'∂Vol = 'E·'dArea = E cosφ dArea     
 Φ(E)=Q/ε
 
 
@@ -186,7 +184,8 @@ P' = χe·ε0·E'
 -- Potencial electrico , 
 
 'E = -∇V = -'grad(V)
-VAB=–∫<B,A> E·dℓ
+   = -dV/dr
+VAB=–∫<B,A> 'E·'dl
 ---- Campo escalar continuo
 ---- E va de potenciales mayores a menores
 
@@ -228,10 +227,10 @@ dE_p= K Q dq /r  = Q dV
 -- Work  
 F_q= –∇·W_e
 -- The elementary work dW that is done by the electric field E in moving a charge q by a displacement dl under the influence of the force Fe is equal
- dW = 'F_e⋅'dℓ  = q 'E⋅'dℓ  =  q_v V dʋ³ / 2  =  ∇·'D·Volt dʋ³ / 2  =  D·E dʋ³ / 2  =  εE2 dʋ³ / 2
-Work to move charge from p1 to p2
-  W/q = - ∫<p1,p2>E⋅dℓ    [J/C o Volt    = ∫p1p2  ∇V⋅dℓ     =V2–V1 
- W1,2= K·Q q (1/r2−1/r1)    =q(K·Q/r2−K·Q/r1)    =q(ɸ2−ɸ1)    =q(V2–V1 )    =U2− U1
+ dW = 'F_e⋅'dl  = q 'E⋅'dl  =  q_v V dʋ³ / 2  =  ∇·'D·Volt dʋ³ / 2  =  'D·'E dʋ³ / 2  =  εE2 dʋ³ / 2
+--   Work to move charge from p1 to p2
+  W/q = - ∫<p1,p2>'E⋅'dl    [J/C o Volt]    = ∫p1p2  ∇V⋅dℓ     =V2–V1 
+ W1,2= K·Q q (1/r2 − 1/r1)    =q(K·Q/r2 − K·Q/r1)    =q(ɸ2−ɸ1)    =q(V2–V1)    =U2− U1
 
 
 dW = 'F·'dl
@@ -250,7 +249,7 @@ F_m = ∫ I dl' × B'
 F1' = (μ·I1·I2/4π) ∫∫ dl1×dl2×ur'/r² ; r=r21
 
 Electric Potential
-ɸ = K·Q/r    ɸ∞ = 0        W_1,∞= qɸ_1 = U1 = q E r    W∞1 = − W1∞     E = V/d
+ɸ = K·Q/r    ɸ_∞ = 0        W_1,∞= q ɸ1 = U1 = q E r    W_∞1 = − W_1∞     E = V/d
 ```
 
 
@@ -476,12 +475,12 @@ Wh = ∫∫∫ wh dv
 
 ### Maxwell
 ```Ada
-∇·D = q_v      -- Gauss
+∇·'D = q_v      -- Gauss
 ∇·B = 0        -- monopolos
 ∇×E = - Bº     -- Lenz-Faraday
 ∇×H = J + Dº   -- Ampere Maxwell
 
-∮D·ds = Q
+∮'D·'ds = Q
 ∮B·ds = 0
 ∮E·dl = -∫ ∂B/∂t ·ds  = -∂ ∫B·ds /∂t
 ∮H·dl = ∫( J + ∂D/∂t )·ds
