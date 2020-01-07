@@ -1007,7 +1007,36 @@ cosA + cosB = 2 cos( (A+B)/2 ) cos( (A-B) /2 )
 cosA - cosB = 2 sen( (A+B)/2 ) sen( (A-B) /2 )
 ```
 
-### Vactorial algebra
+# Vectors
+```Ada
+'A = A â          A=|A|        â=A/A
+A'-B'=De A' a B'
+c·'A= â (cA)
+'A·'B= A B cos∡AB
+'A×'B= A B sin∡AB n
+'A·'A= A²
+('A+'B)²=A²+B²–2·'A·'B
+A'·B'=B'·A'
+cos∡AB= 'B·'A /AB
+'A·('B+'C)='A·'B+'A·'C
+'A×'B = –'B×'A
+'A×('B+'C)='A×'B+'A×'C
+'A·('B×'C)='B·('C×'A)='C·('A×'B)
+'A×('B×'C)='B('A·'C)–'C('A·'B)
+Flujo: dΨ = 'A·d'Surf
+dΦ='A·d'∂Vol
+
+Campos:
+Escalares: U (t,x,y,z)
+Vectoriales: V :=[Vx (t,x,y,z)
+                 ,Vy (t,x,y,z)
+                 ,Vz (t,x,y,z) ]
+
+
+```
+
+
+### Vactorial calculus
 ```Ada
 
 P'  
@@ -1084,5 +1113,76 @@ d² = |p1' - p0'|²
    = (x1-x0)² + (y1-y0)² + (z1-z0)²
    =  ρ1² + ρ0² -2·ρ0·ρ1·cos(φ1-φ0) + (z1-z0)²
     = r1² + r0² - 2·r1·r0·cos(θ1)cos(00) - 2·r1·r0·sen(θ1)sen(00)cos(φ1-φ0)
+
+
+dU= ∇U · dℓ
+∇ = (∂/h1∂u1, ∂/h2∂u2 , ∂/h3∂u3)
+grad U = 𐊼U
+    = (∂U/∂x , ∂U/∂y , ∂U/∂z)
+    = (∂U/∂ρ , 1/ρ·∂U/∂φ , ∂U/∂z)
+    = (∂U/∂r , 1/r·∂U/∂θ , 1/r·senθ ·∂U/∂φ)
+
+div V = 𐊼·V
+    = ∂Vx/∂x+∂Vy/∂y+∂Vz/∂z
+=  1/ρ·∂(ρVρ)/∂ρ +1/ρ·∂Vφ/∂φ +∂Vz/∂z)
+    = 1/r2·∂(r2 Vr)/∂r + 1/r senθ ·∂(senθ Aθ  )/∂θ + 1/r·senθ ·∂Vφ/∂φ
+    =1/h1*h2*h3(∂(V1h2h3/∂u1, ∂h1V2h3/∂u2 , ∂h1h2V3/∂u3)
+𝒜→0∮∂𝒜² V⋅dℓ
+curl V = 𐊼×V =(∂Vz/∂y–∂Vy/∂z)x+(∂Vx/∂z–∂Vz/∂x)y+(∂Vy/∂x–∂Vx/∂y)z
+
+
+
+
+
+
+
+Lap U = div( grad U) =∇2U= ∂2U/∂x2+∂2U/∂y2+∂2U/∂z2
+𐊼·V>0 Fuente 𐊼·V<0 Sumidero
+
+T. Stokes: ∫Superf 𐊼×V ·ds =∮მSuperf V ·dℓ
+T. Divergencia: ∫Volm 𐊼·V dv =∮მSVolm V·ds 
+Circulación ᛗF=F·ℒ    ᛥF=∮მSuperf F·dℓ
+𐊼×𐊼U=0    If ∇×V =0 => V=-∇U    
+𐊼·(𐊼×V)=0      ∇·Vb = 0 =>Vb=∇×Va
+Rotacional = 0 : 𐊼×V=0
+    ᛥF = 0 : Conservativo
+Solenoidal: 𐊼·V=0
+∫𝒜² ∇ × ∇U ·d𝒶² =∮∂𝒜²  ∇U⋅dℓ’=∮𝒞 dU=0
+
+Flujo de V
+ abierto:   𝛙:= V·𝒮²= V𝒮² cos𝛂
+ cerrado:  𝚽:= ∮∂𝒱³ V⋅d𝒶²
+Circulacion de V
+ abierta  𝚼:= V·ℒ
+ cerrada 𝞨:= ∮∂𝒜² V⋅dℓ
+
+Teorema de la Divergencia (Gauss)
+∫𝒱³ ∇·V dʋ³=∮∂𝒱³ V⋅d𝒶²  = 𝚽(V)
+∫𝒱³ div(V) dʋ³=∮∂𝒱³ V⋅d𝒶² 
+
+Teorema de Stokes
+∫𝒜² ∇×V d𝒶² =∮∂𝒜² V⋅dℓ = 𝞨(V)
+  =0 => Superficie cerrada
+
+Gauss
+∮(∂𝒱³) E’⋅d𝒶²’=∫(𝒱³) ∇⋅E’ dʋ³
+
+    div(E’)=∂Ex/∂x+∂Ey/∂y+∂Ez/∂z=∇⋅E
+    
+    ∇⋅E’=ρ/ε
+    ∮(ℒ) E’⋅dℓ’=0; ∇×E’=0
+    ∇×E =| ijk ∇x∇y∇z ExEyEz |
+             =i(∇yEz−∇zEy)+j(∇zEx−∇xEz)+k(∇xEy−∇yEx)
+             = i(∂Ez/∂y−∂Ey/∂z)+j(∂Ex/∂z−∂Ez/∂x)+k(∂Ey/∂x−∂Ex/∂y)
+             =0
+Laplacian
+    div(E’)=−div(grad V )=∇⋅(∇V)=∇² V
+Poisson
+    ∇² V= - ρ / ε
+Laplace (Espacio Libre)
+    ∇² V = 0
+
+
+
 
 ```
