@@ -1,429 +1,7 @@
-# Formulario
-# 1. Eletric Field
-```Ada
-Total electric Flux crossing a closed surface is proportional to the enclosed charge.
-     
-ɸₑ = ∮ È· dS' = Q /ε 
-∇⋅ È = q /ε 
-∇⋅Ｄ' = q_v
-ɸ(D) = ∮ D'· dS' = Q 
-
-With an electric permittivity of vacuum (or air).
-ε ₀ =: 1 / 4π κ  = 8.85E-12  [C²/Nm²]
-
-Electric Potential
-On a Static Electric Field
-∇ * È = 0 = ∮ È· dl'
-... -∇V = È
-
-V = -∫ È· dl`    ,p:path
-∫ p₁
-∫  - È· dl` 
-∫ p₀
-
-= κ q / r
-
-dV = κ dq / r₀
-
--∇V = È  
-
-Irrotacional y Conservativo
-Energía potencial = Qtest · V
-Momento dipolar eléctrico
-p` = Q   dist`
-
-Energía Eléctrica
-wₑ = ε E² /2 = D`·E' /2 
-W =  ∫ wₑ dvol
-
-Vector desplazamiento Eléctrico
-D' = ε₀ È + P` 
-   = ε È  
-ε = ε₀ ε_r 
-ε_r = 1 +χ 
-
-Densidad de carga de Polarización
-D'  = ε₀ ' + P'
- q_s  = ℙ' · ^s^ 
- q_v  = -∇⋅ℙ'
-ℙ'= χ E' 
-
-Condiciones de Contorno
-n^`· (D'₀ - D'₁) = q_s  
-n^ *  (E'₀ - E'₁) = 0  
-E_tan : cte
-D_norm : cte
-
-Eq de Poisson y Laplace
-∇²V = - q_v / ε
-
-L:
-∇²V = 0
-
-```
-# 2.Magnetic Field
-```Ada
-Campo Magnetostático
-∇* B'  = μ j'
-
-∇· B'= 0
-
-
-μ₀ = 4π E-7
-
-Ley de Ampere
-
-∮ B'·dl' = μ₀ I
-∂S
-
-Biot Savat
-B' = ( μ₀ I / 4π) ∫ 1/r² dl'x^r^  
-
-I = ∮ H' · dl' 
-
-Flujo Magnetico
-
-Φ(B) = ∫ B'·dS' 
-Ψ(B) = B'·S' 
-
-Potencial Magnético
-
-A' = ( μ₀ /4π) ∫ ( j' / r ) dr _vol
-
-∇x A' = B'
-
-
-Momento dipolar Magnético
-m' = I S'
-
-M' =   Σ m'
-
-
-Densidad de corriente de Magnetizacion
-superficial:
-J_s' = M' x ^n^
-
-volmetrica:
-J_v' = ∇ x M'
-
-J' = ∇ x ( B'/μ₀ - M')
-  = ∇ x H'
-
-Energia Magnética
-w_m = μ H² /2 = H'·B' /2 
-W_m =  ∫ w_m  dvol
-
-
-Intensidad de campo Magnetico
-H'  =  B'/μ₀ - M'
-H'  =  B'/μ
-μ = μ₀ μ_r =  μ₀(1+χ_m)
-
-```
-
-# 3.Cargas
-```Ada
-q 
-e⁻ = -1.6 E–19 [C]
-q_v = -e⁻·N
-  ---   Densidad de Carga   [C/m^x]
-  dq = dQ = ρ_v dv  = ρ_s ds = ρ_l dl = q_l dl = q_a da = q_v dv
-
-Corriente
-dq = I dt
-I =  dq/dt   = Q/t   =  Ψ('J)   = ∫ 'J·'dA = J·S
-
-[C/s=Amp]
-Conservación de la Carga eléctrica
-∇·J' = - ∂t(q_v) 
-    = - ∂t(e-)
-
-J_v' = s^  I/S 
-J_s'  = l^  I/L 
-
-I = ∫ J_v' · ds'  --s--
-I = ∫ J_v' · dl'   --l--
-
-
-  = Nq qe-  'ʋ¹·'Ａ²     
----   Current Density [A/m2]
-J' = I/surf 'ul   = dI/ds ul'  = q_v 'ν  [A/m²]  -- 'ν :νelocity
-J = I Ａ² = Nq  qe-  ʋ¹     = ρ ʋ¹    = σ E            –∇·J= dρ/dt   [A/m3]
-  -- Eq de Continuidad 
-  ∇·J' =  - ∂ q_v /∂t
-  --  Conductividad
-  J' = σ E'
---  Densidad superficial de corriente
- ｊ' = I  / L    'L    = d I /dℓ  'uℓ 
---  Corrientes estacionarias 
-∇·J= 0     ∮<∂ｖ³ >  J ⋅dａ²=0        ∇ × E = 0    ∮∂Ａ²  E⋅dℓ =0
-
-```
-
-# 4. Condiciones de Contorno
-```Ada
-Condiciones de Contorno Electrico
-n^  · (D₀' - D₁') =  q_s  
-n^ x (E₀' - E₁') =   
-E'tan : cte
-D'norm : cte
-
-Condiciones de Contorno Magnetico
-n^ x (H₀' - H₁') = J_s'  
-n^  ·(H₀' - H₁') = 0
-H'tan : cte
-B'norm : cte
-
-```
-
-# 5. Fuerzas
-```Ada
-Lorentz
-F' = q (E' + vel' x B')
-
-Fuerza Magnética
-
-F' = q  vel' x B'
-    =  I  vel' x B'
-
-```
-
-# A. Maxwell Eq
-```Ada
-∇⋅ E' = q_v /ε 
-     ∇⋅Ｄ' = q_v
-
-∇⋅B' = 0
-   B' =  ∇xA'
-
-∇ x E' = -B'º˙
-    = - ∂t(B')
-
-∇ x H' = J'˙+ D'º
-     = J' + ∂t(D')
-
-J' = σ E'  
-
-Potencial
-E'  = -∇V - ∂t(A')
-∇A' = 0
-
-∇²A' = - μ J'
-
-A'(r)=  (μ₀/4π) ∫ ( J' / r ) dr
-
-
-
-c = 3E8 [m/s]
-c = 1/√ε0·µ0
-  ---   Permeabilidad del vacío
-  µ0 = 4πE–7 [H/m]  -- Henry/meter
-  ---   Permitividad del vacío
-  ε0 = 1/36π E–9  ≅8.854 E–12  [F/m]
-```
-# Wabe Eq
-```Ada
-
-Ecuación de onda
-Potenciales retardados
-∇² V + εμ Vºº = - q_v /ε
-∇²A' - εμ A'ºº = - μJ' 
-
-A' = (1/4πε) ∫ q_v(t-r/c) / r  dvol
-V = (μ/4π)  𝕛⃗(t-r/c) / r dvol
-c: vel de la luz
-
-```
-
-#  X.1 Vector Calculus
-```Ada
-Vector Calculus
-Vector
-V̄  =  Vx x̑  + Vy ŷ + Vz z̑
- 
-Scalar Field
- U (x,y,z) 
-
-Vector Field
- V̄(x,y,z) = x̑ Vx(x,y,z)  + ŷ Vy(x,y,z) + z̑ Vz(x,y,z)
-
-Scalar Dot Product
-V̄·W̄
- V̄·W̄ = V W cosα
-     =  vx wx + vy wy + vz wz
-
-Vectorial Cross Product
-V̄ × W̄
-= V W sinα
-= 
-| x̑      ŷ       z̑ |
-| Vx   Vy    Vz |
-| Wx  Wy  Wz |
-
-Gradient of Scalar Field
-Dirección vector de máximo crecimiento de un campo escalar.
- ∇U = (∂U/∂x,∂U/∂y,∂U/∂z)
-
-⊿ Su módulo en cada punto nos da el valor de la derivada direccional máxima
-⊿ Su dirección en cada punto nos indica la dirección de máxima variación de la función
-⊿ Es perpendicular en todo punto a las superficies equiescalares delcampo
-Divergence of Vector Field
-∇⋅V̄ = ∂vx/∂x + ∂vy/∂y + ∂vz/∂z
-
- Fuente de campo : + 
- Sumidero de campo : -  
- Campo : 0 
-
-Tm of Divergence
-∮[vol](∇⋅V̄ ) dv = ∮[∂vol] V̄⋅dS'
-
-ɸ(V̄)  = Source output 
-Ψs(V̄) = Flux through surface
-
-Curl of Vector Field
- ∇× V̄ = 
-| x̑      ŷ        z̑  |
-|∂x  ∂y    ∂z |
-| vx    vy      vz  |
-
-
-Tm of Stokes
- ∮s ∇× V̄ ⋅dS' =  ∮[∂s] V̄ · dL'
-
-Identities
-∇× ∇U =  0
-∇·(∇× V̄) =  0
-
-Laplacian
- ∇²U  = ∂²U/∂x² + ∂²U/∂y² + ∂²U/∂z²
-      = ρ⁻¹· ∂ρ( ρ ·∂ρ(U)) +  ρ⁻²·∂(U)/∂φ² + ∂²(U)/∂z²
-      = r⁻²· ∂r( r²·∂r(U)) + (1/r·sinθ)·∂θ( sinθ·∂θ(U) ) + (1/r²·sin²θ) ·∂²(U)/∂φ²
- 
- ∇²V̄ = ∇(∇⋅V̄) - ∇×∇× V̄
-
-∇⋅U = (∂U/∂x, ∂U/∂y, ∂U/∂z)
-    = (∂U/∂ρ, (1/ρ) ∂U/∂φ, ∂U/∂z)
-    = (∂U/∂r, (1/r) ∂U/∂θ, (1/rsinθ)  ∂U/∂φ)
-
-
-
-∇⋅V̄ = ∂vx/∂x + ∂vy/∂y + ∂vz/∂z
-    = (1/ρ) ∂( ρ · V_ρ )/∂ρ + (1/ρ) ∂Vφ/∂φ + ∂vz/∂z
-    = (1/r²) ∂( r² · V_r )/∂r + (1/rsinθ) ∂(V_θ · sinθ)/∂φ + (1/rsinθ) ∂Vφ/∂φ 
-
-
-∇× V̄ = ...
-[ h1·u1   h2·u2   h3·u3;
-  ∂u1     ∂u2     ∂u3;
-  h1V1    h2V2    h3V3] · (1/(h1·h2·h3) )
-```
-
-
-# X.2.Coordenade Systems
-```Ada
-
-P'  
-  = x·ux + y·uy + z·uz
-  = ρ·uρ + φ·uφ + z·uz
-  = r·ur + θ·uθ + φ·uφ
-
-
- Diferencial de linea  
-dl'
-   = dx·ux + dy·uy + dz·uz = (dx,dy,dz)
-   = (dρ, ρ·dφ, dz)
-   = (dr, r·dθ, r·sin(θ)·dφ )
-
- Diferencial de superficie  
-
-dS  
-   = us · (dydz,dxdz,dxdy)
-   = us · (ρ·dφ·dz, dρ·dz, ρ·dφ·dz)
-   = us · (r²·sinθ·dθ·dφ, r·sinθ·dφ·dr, r·dr·dθ )
-
- Diferencial de volumen  
-dv
-   =  dxdydz
-   =  ρ·dρ·dφ·dz
-   =  r²·sinθ·dr·dθ·dφ
-
- Cambio de coordenadas
-
-[Vx]    [ cos(φ), -sen(φ), 0]*[Vρ]
-[Vy]  = [ sen(φ),  cos(φ), 0]*[Vφ]
-[Vz]    [ 0,       0,      1]*[Vz]
-
-[Vρ]    [  cos(φ),  sen(φ), 0]*[Vx]
-[Vφ]  = [ -sen(φ),  cos(φ), 0]*[Vy]
-[Vz]    [  0,       0,      1]*[Vz]
-
-[Vρ]    [ sen(θ),  cos(θ),  0]*[Vr]
-[Vφ]  = [      0,       0,  1]*[Vθ]
-[Vz]    [ cos(θ),  -sen(θ), 0]*[Vφ]
-
-[Vr]    [  sen(θ), 0,  cos(θ)]*[Vρ]
-[Vθ]  = [  cos(θ), 0, -sen(θ)]*[Vφ]
-[Vφ]    [  0,      1,       0]*[Vz]
-
-[Vx]    [ sen(θ)cos(φ),  cos(θ)cos(φ),  -sin(φ)]*[Vr]
-[Vy]  = [ sen(θ)sen(φ),  cos(θ)sen(φ),   cos(φ)]*[Vθ]
-[Vz]    [       cos(θ),       -sen(θ),        0]*[Vφ]
-
-[Vr]    [ sen(θ)cos(φ),  sen(θ)sen(φ),   cos(θ)]*[Vx]
-[Vθ]  = [-cos(θ)cos(φ),  cos(θ)sen(φ),  -sen(θ)]*[Vy]
-[Vφ]    [      -sen(φ),        cos(φ),        0]*[Vz]
-
-ur =  cosθ·uz + sinθ·uρ   
-uθ = -sinθ·uz + cosθ·uρ
-uρ =  cosθ·uθ + sinθ·ur 
-   =  cosφ·ux + sinφ·uy 
-uφ = -sinφ·ux + cosφ·uy
-ux =  cosφ·uρ - sinφ·uφ 
-uy =  sinφ·uρ + cosφ·uφ 
-uz =  cosθ·ur - sinθ·uφ 
-
- x = ρ·cosφ
- y = ρ·sinφ
- z = r·cosθ     
- ρ = r·sinθ  = √(x²+y²)
- θ = cos⁻¹(z/r) =  arcos(z/r)
- φ = tg⁻¹(y/x)  =  arctg(y/x)  = x ∡ y 
- r = |(x,y,z)|  =  √(x²+y²+z²) = √(ρ²+𝑧²)
-```
-****
 # Campos Electromagnéticos
 
 ###  Carga  `[Coulomb] = [C]`
 ```Ada
-Carga
-q
-ε⁻ = -1.6 E–19 [C]
-
-[Coulomb] = [C]
-Densidad de Carga
-dq = ρv dv = ρs ds = ρℓ dℓ
-
-Corriente [C/s=Amp]
-dq = I dt
-Current Density [A/m2]
-J = I â
-Electric Intensity
-E [V/m]
-Electric Density
-D [C/m2] =ε E
-Magnetic Intensity
-H [A/m]
-Magnetic Density
-B [Tesl] =µH
-Velocidad de la Luz
-c=3E8
-Permeabilidad del vacío
-µ0=4πE–7
-Permitividad del vacío
-ε0=1/36π E–9 ≅8.854 E–12
-c=1/√ε0·µ0 =3ᴇ8
-
-
 q 
 e⁻ = -1.6 E–19 [C]
 q_v = -e⁻·N
@@ -431,8 +9,6 @@ q_v = -e⁻·N
   dq = dQ = ρ_v dv  = ρ_s ds = ρ_l dl = q_l dl = q_a da = q_v dv
 
 ʋ¹: velocidad de electrones    𝓈²: superficie corte que atraviesa    𝓉: tiempo Nq: Número de cargas     𝟈: dens. carga libre (de moverse)    𝞼: Conductividad
-
-
 
 ```
 
@@ -556,13 +132,14 @@ E0: Initial Electric field
   E0 =causa> E_reactivo      
   E0 –> E_total    
   E = E0 + E_reactivo
---- En conductores
-E_reactivo = – E0 => E  = 0
---- En Materiales 
- εr = E0 / E        ε = εr ε0      E_tangencial = en ambos medios      ( 'D2 – 'D1 ) · '𝒶² = - qs
-Eout * sen( θout) = Ein * sen( θin)        
-εout *  Eout * cos( θout) = εin * Ein * cos( θin)
-  tan( θout ) /  tan( θin )  = εout / εin
+    --- En conductores
+    E_reactivo = – E0 => E  = 0
+    --- En Materiales 
+    εr = E0 / E        ε = εr ε0      E_tangencial = en ambos medios      
+    ( 'D2 – 'D1 ) · '𝒶² = - qs
+    Eout * sen( θout) = Ein * sen( θin)        
+    εout *  Eout * cos( θout) = εin * Ein * cos( θin)
+    tan( θout ) /  tan( θin )  = εout / εin
 
 ```
 
@@ -579,32 +156,32 @@ V_AB   =   – ∫<B,A> 'E·'dl
 
 V = ∑Vi --Superposicion
 
--- de carga puntual respecto a V(infinito)=0
-V = k Q / r     [volt] 
+  -- de carga puntual respecto a V(infinito)=0
+  V = k Q / r     [volt] 
 
--- diferencial de potencial
-dV = k dQ / r    -- r = p-p0
-   = dQ/4π·ε·r
-V = k ∫ q_x/r  dx
+  -- diferencial de potencial
+  dV = k dQ / r    -- r = p-p0
+     = dQ/4π·ε·r
+  V = k ∫ q_x/r  dx
  
--- de momento dipolar electrico
-V = 'p·'ur k / r²
-  -- 'p = q·'d
+  -- de momento dipolar electrico
+  V = 'p·'ur k / r²
+    -- 'p = q·'d
 
 
--- Potencial desde el campo electrico
-V(A)-V(B) = V_AB 
-   = -∫<B,A> E dr
+  -- Potencial desde el campo electrico
+  V(A)-V(B) = V_AB 
+     = -∫<B,A> E dr
 
 Energia_potencial = q V
 
 -- Energia Electrostatica
-we = 'E·'D /2 = εE² /2 [J/m3]  -- Densidad de @
-We = ∫∫∫ we dv [J]
-We = C·V² /2 
+  we = 'E·'D /2 = εE² /2 [J/m3]  -- Densidad de @
+  We = ∫∫∫ we dv [J]
+  We = C·V² /2 
 
 -- Energia Potencial 
-dE_p= K Q dq /r  = Q dV
+  dE_p= K Q dq /r  = Q dV
 ```
 
 
@@ -620,13 +197,9 @@ F_q= –∇·W_e
   W/q = - ∫<p1,p2>'E⋅'dl    [J/C o Volt]    = ∫p1p2  ∇V⋅dℓ     =V2–V1 
  W1,2= K·Q q (1/r2 − 1/r1)    =q(K·Q/r2 − K·Q/r1)    =q(ɸ2−ɸ1)    =q(V2–V1)    =U2− U1
 
-
-dW = 'F·'dl
-'F = ∇W
-W = Q·(V_B - V_A)   
-  = Q·ΔV
-  = ∫ F'·dl'
-  = Δ·Ec
+  dW = 'F·'dl
+ 'F = ∇W
+W = Q·(V_B - V_A)     = Q·∇V    = ∫ F'·dl'    = ∇·Ec
 V(r') = V0 + Q / 4π ε0 r  
 V_AB = -V_BA
 --  Poisson
