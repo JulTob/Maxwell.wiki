@@ -1,3 +1,5 @@
+ <img src="https://tiposdeenergia.online/wp-content/uploads/origen-energia-radiante.jpg" alt="Smiley face" height="242" width="1000" align="right"> 
+
 # Ondas
 Función que varía en el espacio y el tiempo
 ```math
