@@ -1,10 +1,11 @@
 #### Una guia de ondas rectangular con dimensiones
 a = 2.3 cm   
 b = 1.0 cm   
-está rellena con un medio de
-εr = 2.25
-μr = 1
-Modo : TM(1,1)
+está rellena con un medio de   
+εr = 2.25   
+μr = 1   
+
+a) Modo : TM(1,1)
 ```Ada 
 -- h ?  ( valor característico ) --
 h = sqrt(
@@ -24,6 +25,38 @@ f_c = ( 1 / 2√με )
 
 
 
+
+b) Si la frecuencia de operación es un 15% mayor que la frecuencia de corte.   
+Suρ =poner que la guía de onda no tiene perdidas para los modos de propagación.   
+Calcular :
+
+```Ada
+TM: 
+Z
+β
+```
+
+
+
+2. Una onda TE(1,0) a 10GHz se propaga en una guía de ondas rectangular con dimensiones internas
+a = 1.5 cm   
+b = 0.6 cm   
+Rellena con polietileno
+εr = 2.25   
+μr = 1     
+Determine:   
+```Ada
+--  constante de fase?
+--  Longitud de onda de la guía?
+--  La velocidad de fase?
+-- La impedancia de la onda?
+```
+
+3. Una guía de ondas rectangular de 5cmx2cm rellena de aire tiene 0.8m de longitud y debe suministrar 1.2kW a una carga adaptada a 4.5GHz.   
+Suponga que la cte de atenuación es de 0.05 dB/m y calcule:
+a) La potencia media de entrada requerida para la guía de onda.   
+b) Cantidad total de potencia disipada en las paredes de la guía.   
+c) Elvalor máximo de la intensidad eléctrica dentro de la guía.
 
 
 ### Guia de onda rectangular
