@@ -159,6 +159,7 @@ P_q = |P| cos(angl(Q,R)) uQ
 ```
 
 # Practice Excercise 1.5
+```
 E =      + 3'ay  + 4'az
 F = 4'ax - 10'ay + 5'az
 begin
@@ -172,3 +173,35 @@ ExF = ux'(15+40)+uy'(16)+uz'(-12)
     =(55,16,12)
 u'g = (11/sqrt(137), 16/(5 sqrt(137)), -12/(5 sqrt(137)))
     = {0.939793, 0.273394, -0.205046}
+```
+
+# Example 1.6
+```Ada
+-- Derive the Cosine formula
+A**2 = B**2 + C**2 - 2·B·C·cos(angl_A)
+
+triangle := "
+a _______C______ b
+  \            /
+    \        /
+    B \    / A  
+        \/
+         c
+"
+--  A + B + C = 0
+-- A = - 8 -C
+--   A**2 = (B+C)(B+C) = B**2 + C**2 + 2 B·C
+       = B**2 + C**2 - 2 B C cos a
+-- a is the angle between b and c
+```
+```Ada
+The area of the triangle is half of the cross product
+|AxB|/2  = |BxC|/2 = |CxA|/2
+A·B·sin(c) = B·C·sin(a) = C·A·sin(b)
+-- Diviing throgh ABC
+sin(a) / A
+=
+sin(b) / B
+=
+sin(c) / C
+```
