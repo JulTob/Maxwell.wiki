@@ -1,3 +1,21 @@
+# Campos estáticos 
+Los campos **estáticos** son **_independientes_**
+```Python 
+𝛁⋅D = q_v
+
+𝛁×E = 0
+
+𝛁⋅B = 0
+
+𝛁×H = J
+
+```
+
+***
+# Campos Dinámicos
+
+♻️ Los campos son interdependientes. Se producen entre ellos.  
+
 ```unicode
 𝛁·𝔼⃗ = qᵥ /𝛆₀  
    𝛁·𝔻⃗ = qᵥ
