@@ -1,8 +1,8 @@
 # Formulario
 # 1. Eletric Field
-```Ada
+
 Total electric Flux crossing a closed surface is proportional to the enclosed charge.
-     
+```Ada  
 ɸₑ = ∮ È· dS' = Q /ε 
 ∇⋅ È = q /ε 
 ∇⋅Ｄ' = q_v
@@ -11,8 +11,10 @@ Total electric Flux crossing a closed surface is proportional to the enclosed ch
 With an electric permittivity of vacuum (or air).
 ε ₀ =: 1 / 4π κ  = 8.85E-12  [C²/Nm²]
 
+
 Electric Potential
 On a Static Electric Field
+
 ∇ * È = 0 = ∮ È· dl'
 ... -∇V = È
 
@@ -64,7 +66,7 @@ L:
 # 2.Magnetic Field
 ```Ada
 Campo Magnetostático
-∇* B'  = μ j'
+∇x B'  = μ j'
 
 ∇· B'= 0
 
@@ -77,7 +79,7 @@ Ley de Ampere
 ∂S
 
 Biot Savat
-B' = ( μ₀ I / 4π) ∫ 1/r² dl'x^r^  
+B' = ( μ₀ I / 4π) ∫ (1/r²) dl'x^r^  
 
 I = ∮ H' · dl' 
 
@@ -88,9 +90,9 @@ Flujo Magnetico
 
 Potencial Magnético
 
-A' = ( μ₀ /4π) ∫ ( j' / r ) dr _vol
+A' = ( μ₀ /4π) ∫ ( J' / r ) dr _vol
 
-∇x A' = B'
+∇xA' = B'
 
 
 Momento dipolar Magnético
@@ -146,15 +148,20 @@ I = ∫ J_v' · dl'   --l--
 
 
   = Nq qe-  'ʋ¹·'Ａ²     
+
 ---   Current Density [A/m2]
 J' = I/surf 'ul   = dI/ds ul'  = q_v 'ν  [A/m²]  -- 'ν :νelocity
 J = I Ａ² = Nq  qe-  ʋ¹     = ρ ʋ¹    = σ E            –∇·J= dρ/dt   [A/m3]
+
   -- Eq de Continuidad 
   ∇·J' =  - ∂ q_v /∂t
+
   --  Conductividad
   J' = σ E'
+
 --  Densidad superficial de corriente
  ｊ' = I  / L    'L    = d I /dℓ  'uℓ 
+
 --  Corrientes estacionarias 
 ∇·J= 0     ∮<∂ｖ³ >  J ⋅dａ²=0        ∇ × E = 0    ∮∂Ａ²  E⋅dℓ =0
 
@@ -770,7 +777,7 @@ H'  = κ'×R' /2
 τ' = r' × F' = m'×B'
 
 -- Momento dipolar magnetico
-m = I·S_area·un'
+m' = I·S_area·un'
  'A = μ 'm×'ur / 4π·r²
 
 B = (m·μ0/4π·r³) (2·cos(θ)ur' + senθ uθ' )  --  Dipolo magnetico
