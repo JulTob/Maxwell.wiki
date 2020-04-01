@@ -2,7 +2,8 @@
 ## Scalars and vectors 
 ###  Scalar
 A magnitude.  
-> 𝚔
+> 𝚔   
+
 Charge, current and energy are scalars.
 
 ###  Vector
