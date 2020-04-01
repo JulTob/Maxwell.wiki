@@ -58,8 +58,9 @@ from W to V
 ###  Scaling
 𝚔 times 𝖵⃗
 ```Ada
- S⃗ = k·𝖵⃗ = 
-    = 𝐱̂(k·v𝓍) + 𝐲̂(k·v𝓎) + 𝐳̂(k·v𝓏)
+ S⃗ = k·𝖵⃗ 
+   = 𝙫̂ k·𝖵
+     = 𝐱̂(k·v𝓍) + 𝐲̂(k·v𝓎) + 𝐳̂(k·v𝓏)
 ```
 
 ###  Scalar Dot Product 
