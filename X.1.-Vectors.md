@@ -30,9 +30,17 @@ A vector of magnitude = 1
 𝑣̂ = 𝖵⃗/𝖵
 ```
 
+
+<img 
+src="https://mathworld.wolfram.com/images/eps-gif/ParallelogramLaw_1000.gif" 
+alt="V_Addition" 
+ width="150" 
+height="250" 
+align="right">
+
 ###  Vector addition 
 Parallelogram's diagonal with sides W⃗, 𝖵⃗
-```TEXT
+```Ada
  A⃗ = V⃗ + W⃗ = W⃗  + V⃗ = 
     = 𝐱̂( v𝓍 + W𝓍) + 𝐲̂(v𝓎 + W𝓎) + 𝐳̂(v𝓏 + W𝓏)
 ```
