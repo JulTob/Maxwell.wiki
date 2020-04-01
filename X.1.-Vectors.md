@@ -34,8 +34,8 @@ A vector of magnitude = 1
 <img 
 src="https://mathworld.wolfram.com/images/eps-gif/ParallelogramLaw_1000.gif" 
 alt="V_Addition" 
- width="150" 
-height="250" 
+ width="200" 
+height="270" 
 align="right">
 
 ###  Vector addition 
