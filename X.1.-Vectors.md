@@ -38,12 +38,14 @@ alt="V_Addition"
 height="270" 
 align="right">
 
+
 ###  Vector addition 
 Parallelogram's diagonal with sides W⃗, 𝖵⃗
 ```Ada
  A⃗ = V⃗ + W⃗ = W⃗  + V⃗ = 
     = 𝐱̂( v𝓍 + W𝓍) + 𝐲̂(v𝓎 + W𝓎) + 𝐳̂(v𝓏 + W𝓏)
 ```
+
 
 
 
@@ -55,6 +57,7 @@ from W to V
 ```
 
 
+
 ###  Scaling
 𝚔 times 𝖵⃗
 ```Ada
@@ -62,6 +65,8 @@ from W to V
    = 𝙫̂ k·𝖵
      = 𝐱̂(k·v𝓍) + 𝐲̂(k·v𝓎) + 𝐳̂(k·v𝓏)
 ```
+
+
 
 ###  Scalar Dot Product 
 ```math
@@ -76,6 +81,16 @@ from W to V
  𝖵⃗·𝖵⃗ = 𝖵²
   
 ```
+
+### Pitagoric identity
+```Matlab
+C = |A⃗+B⃗| = √[ A² + B² - 2ABcos𝛼 ]
+          = √[ A⃗² + B⃗² + 2A⃗·B⃗ ]
+𝛼 + θ = 180
+```
+
+
+
 
 ### Proyection
 V onto W
@@ -99,6 +114,9 @@ d' = V'- V'_w
   𝖵⃗ₙ = Vₙ ûₙ 
 ```
 
+
+
+
 ###  Vectorial Cross Product
 ```math
  𝖵⃗⨯𝖶⃗ 
@@ -112,6 +130,9 @@ d' = V'- V'_w
  𝖵⃗⨯(A⃗+B⃗) =  𝖵⃗⨯A⃗+𝖵⃗⨯B⃗
  0 : Null or ∥ Parallel ∥
 ```
+
+
+
 
 ###  Triple Product
 ```math
@@ -127,6 +148,8 @@ Volumen of parallepipet
 ```
 
 
+
+
 ###  Double Cross Product
 ```math
  (U⃗⨯𝖵⃗)⨯𝖶⃗ 
@@ -140,6 +163,8 @@ Volumen of parallepipet
 
 
 
+
+
 ### Scalar Field
 ```math
  U (𝓍,𝓎,𝓏) 
@@ -148,10 +173,14 @@ Volumen of parallepipet
 
 
 
+
+
 ### Vector Field
 ```math
  𝖵⃗ (𝓍,𝓎,𝓏) =  𝐱̂·v𝓍(𝓍,𝓎,𝓏)  + 𝐲̂·v𝓎(𝓍,𝓎,𝓏) + 𝐳̂·v𝓏(𝓍,𝓎,𝓏)
 ```     
+
+
 
 
 
@@ -175,6 +204,9 @@ Dirección vector de máximo crecimiento de un campo escalar.
 
 
 
+
+
+
 ###  Divergence of Vector Field
 Medida de la intensidad de fuente.
 ```math
@@ -189,6 +221,8 @@ Medida de la intensidad de fuente.
 
 
 
+
+
 ####  Tm of Divergence
 ```math
  ∰[𝓋ℴ𝓁]( ∇⋅𝖵⃗ ) 𝒹𝓋 = ∯[𝛛𝓋ℴ𝓁] 𝖵⃗⋅𝒹𝓐⃗
@@ -196,6 +230,8 @@ Medida de la intensidad de fuente.
 𝛷(𝖵⃗)  = Source output 
 Ψₐ(𝖵⃗) = Flux through surface
 ```
+
+
 
 
 
@@ -224,10 +260,14 @@ Medida de intensidad de vortice.
 
 
 
+
+
 ####  Tm of Stokes
 ```math
  ∯𝓈 ∇⨯𝖵⃗ ⋅𝒹𝐒⃗ =  ∮[𝛛𝓈] 𝖵⃗⋅𝒹𝓛⃗
 ```
+
+
 
 
 
@@ -248,8 +288,10 @@ Medida de intensidad de vortice.
 
 
 
+
+
 ####  Laplacian
-```math
+```Matlab
  div(grad(U)) =
  ∇²U  = ∂²U/∂𝓍² + ∂²U/∂𝓎² + ∂²U/∂𝓏²
       = ρ⁻¹· ∂ρ( ρ·∂ρ(U)) +  ρ⁻²·∂(U)/∂φ² + ∂²(U)/∂𝓏²
@@ -257,6 +299,8 @@ Medida de intensidad de vortice.
  
  ∇²𝓥⃗ = ∇(∇⋅𝓥⃗) - ∇⨯∇⨯𝓥⃗
 ```
+
+
 
 
 ```Matlab
