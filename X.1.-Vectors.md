@@ -10,10 +10,15 @@ A directional magnitude.
 ```Ada
 𝖵⃗
 
+ 𝖵⃗ = 𝙫̂ 𝖵
+
+
+
  𝖵⃗ =  v𝓍 𝐱̂  + v𝓎 𝐲̂ + v𝓏 𝐳̂      
    =  (v𝓍, v𝓎, v𝓏)   
 
  𝖵 =  √ v𝓍² + v𝓎² + v𝓏²
+
 ```
 Forces are vectors.
 
