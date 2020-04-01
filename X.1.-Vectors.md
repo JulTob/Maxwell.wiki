@@ -1,15 +1,13 @@
 # Vector Algebra
 ## Scalars and vectors 
 ###  Scalar
-A magnitude.   
-```
-k
-```
-
+A magnitude.  
+> 𝚔
+Charge, current and energy are scalars.
 
 ###  Vector
 A directional magnitude.
-```
+```Ada
 𝖵⃗
 
  𝖵⃗ =  v𝓍 𝐱̂  + v𝓎 𝐲̂ + v𝓏 𝐳̂      
@@ -17,6 +15,8 @@ A directional magnitude.
 
  𝖵 =  √ v𝓍² + v𝓎² + v𝓏²
 ```
+Forces are vectors.
+
 
 # Unit vector
 A vector of magnitude = 1
