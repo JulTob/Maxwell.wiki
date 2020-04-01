@@ -24,11 +24,18 @@ A directional magnitude.
 Forces are vectors.
 
 
+
+
+
 # Unit vector
 A vector of magnitude = 1
 ```
 𝑣̂ = 𝖵⃗/𝖵
 ```
+
+
+
+
 
 
 <img 
@@ -49,12 +56,16 @@ Parallelogram's diagonal with sides W⃗, 𝖵⃗
 
 
 
+
+
 ###  Vector diference 
 from W to V
 ```TEXT
  D⃗ = W⃗𝖵⃗ = 𝖵⃗ - W⃗ 
     = 𝐱̂( v𝓍 - W𝓍) + 𝐲̂(v𝓎 -W𝓎) + 𝐳̂(v𝓏 - W𝓏)
 ```
+
+
 
 
 
@@ -65,6 +76,8 @@ from W to V
    = 𝙫̂ k·𝖵
      = 𝐱̂(k·v𝓍) + 𝐲̂(k·v𝓎) + 𝐳̂(k·v𝓏)
 ```
+
+
 
 
 
@@ -82,12 +95,16 @@ from W to V
   
 ```
 
+
+
 ### Pitagoric identity
 ```Matlab
 C = |A⃗+B⃗| = √[ A² + B² - 2ABcos𝛼 ]
           = √[ A⃗² + B⃗² + 2A⃗·B⃗ ]
 𝛼 + θ = 180
 ```
+
+
 
 
 
@@ -117,6 +134,9 @@ d' = V'- V'_w
 
 
 
+
+
+
 ###  Vectorial Cross Product
 ```math
  𝖵⃗⨯𝖶⃗ 
@@ -126,7 +146,7 @@ d' = V'- V'_w
 | w𝓍  w𝓎  w𝓏  |
 
  | 𝖵⃗⨯𝖶⃗ |  = V 𝖶 sinθ
- 𝖵⃗⨯𝖶⃗ = - 𝖶⃗⨯𝖵⃗
+ 𝖵⃗⨯𝖶⃗ = − 𝖶⃗⨯𝖵⃗
  𝖵⃗⨯(A⃗+B⃗) =  𝖵⃗⨯A⃗+𝖵⃗⨯B⃗
  0 : Null or ∥ Parallel ∥
 ```
