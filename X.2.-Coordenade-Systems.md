@@ -7,7 +7,7 @@ Dependiendo de la geometría del problema se utilizará uno de los siguientes si
 
 
 
-## ℭ𝔞𝔯𝔱𝔢𝔰𝔦𝔞𝔫𝔞𝔰 ⟀
+# ℭ𝔞𝔯𝔱𝔢𝔰𝔦𝔞𝔫𝔞𝔰 ⟀
  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Coord_system_CA_0.svg/1200px-Coord_system_CA_0.svg.png" alt="Smiley face" height="242" width="202" align="right"> 
 
 ```math
@@ -28,15 +28,19 @@ z: ℝ
 ```
 ####    𝘋𝘦𝘧𝘪𝘯𝘪𝘤𝘪𝘰𝘯 𝘥𝘦𝘭 𝘦𝘴𝘱𝘢𝘤𝘪𝘰 (𝘌𝘶𝘤𝘭𝘪𝘥𝘦𝘰)
 ```Ada 
-(𝘶1,𝘶2,𝘶3)=(𝘹,𝘺,𝘻) 
- 𝓱=(1,1,1) 
+(𝘶₁, 𝘶₂, 𝘶₃) = (𝘹, 𝘺, 𝘻) 
+ 𝓱 = (1, 1, 1) 
 ```
+
+
 ####     P̲r̲o̲d̲u̲c̲t̲
 ```Ada
 [𝕩› × [𝕪› = [𝕫›      [𝕪› × [𝕫› = [𝕩›       [𝕫› × [𝕩› = [𝕪›
 
 [𝕩›·[𝕪› = [𝕫›·[𝕩› = [𝕪›·[𝕫› = 𝟘
 ```
+
+
 #### 𝓜𝓸𝓭𝓾𝓵𝓾𝓼
 ```Ada
 𝒜⃗ = √ 𝒜𝓍²  +  𝒜𝓎²  +  𝒜𝓏²  ]
@@ -48,8 +52,10 @@ z: ℝ
 
 
 
-## ℭ𝔦𝔩𝔦𝔫𝔡𝔯𝔦𝔠𝔞𝔰 
- <img src="https://mse.redwoods.edu/darnold/math50c/mathjax/spherical/spherical3.png" alt="Smiley face" height="242" width="242" align="right"> 
+
+
+# ℭ𝔦𝔩𝔦𝔫𝔡𝔯𝔦𝔠𝔞𝔰 
+ <img src="https://mse.redwoods.edu/darnold/math50c/mathjax/spherical/spherical3.png" alt="Smiley face" height="282" width="272" align="right"> 
 
 ```math
 A = (Aρ, Aφ, A𝑧)
