@@ -181,8 +181,25 @@ Volumen of parallepipet
  0 : Null or ∥ Parallel ∥
 ```
 
+## Vector Change of Basis
+To change a vector `x i + y j + z k` into a new set of axis `i', j', k'`
+```Matlab
+i = (i·i') i' + (i·j') j' + (i·k') k'
+j = (j·i') i' + (j·j') j' + (j·k') k'
+k = (k·i') i' + (k·j') j' + (k·k') k'
+# Must be a set of unit vectors
+i'i' = j'·j' = k'·k' = 1
+i'·j' = j'·k' = k'·i' = 0
 
+r = x i + y j + z k 
+  = x'i' + y'j' + z'k'
 
+x' = (i·i') x + (i·j') y + (i·k') z
+y' = (j·i') x + (j·j') y + (j·k') z
+z' = (k·i') x + (k·j') y + (k·k') z
+
+r' = A·x
+```
 
 
 ### Scalar Field
