@@ -46,7 +46,7 @@ height="270"
 align="right">
 
 
-###  Vector addition 
+#  Vector addition 
 Parallelogram's diagonal with sides W⃗, 𝖵⃗
 ```Ada
  A⃗ = V⃗ + W⃗ = W⃗  + V⃗ = 
@@ -58,7 +58,7 @@ Parallelogram's diagonal with sides W⃗, 𝖵⃗
 
 
 
-###  Vector diference 
+#  Vector diference 
 from W to V
 ```Matlab
  D⃗ = W⃗𝖵⃗ = 𝖵⃗ - W⃗ 
@@ -69,7 +69,7 @@ from W to V
 
 
 
-###  Scaling
+#  Scaling
 𝚔 times 𝖵⃗
 ```Ada
  S⃗ = k·𝖵⃗ 
@@ -81,7 +81,7 @@ from W to V
 
 
 
-###  Scalar Dot Product 
+#  Scalar Dot Product 
 ```math
  𝖵⃗·W⃗ = V · W · cosθ
      = v𝓍·W𝓍 + v𝓎·W𝓎 + v𝓏·W𝓏
@@ -109,7 +109,7 @@ C = |A⃗+B⃗| = √[ A² + B² - 2ABcos𝛼 ]
 
 
 
-### Proyection
+# Proyection
 V onto W
 ```Matlab
 V'_w = V · cosθvw uw'
@@ -138,7 +138,7 @@ d' = V'- V'_w
 
 
 
-###  Vectorial Cross Product
+#  Vectorial Cross Product
 ```matlab
  𝖵⃗⨯𝖶⃗ 
 ==============
@@ -203,7 +203,7 @@ r' = A·x
 ```
 
 
-### Scalar Field
+# Scalar Field
 ```matlab
  U (𝓍,𝓎,𝓏) 
 ```
@@ -213,8 +213,8 @@ r' = A·x
 
 
 
-### Vector Field
-```matlab
+# Vector Field
+```MatLab
  𝖵⃗ (𝓍,𝓎,𝓏) =  𝐱̂·v𝓍(𝓍,𝓎,𝓏)  + 𝐲̂·v𝓎(𝓍,𝓎,𝓏) + 𝐳̂·v𝓏(𝓍,𝓎,𝓏)
 ```     
 
@@ -310,6 +310,9 @@ If 𝖛⃗ is the velocity of a fluid of uniform density, the ___flux___
 
 𝛷(𝖵⃗)  = Source output 
 Ψₐ(𝖵⃗) = Flux through surface
+
+𝓭𝚽(𝖛⃗)  = ∫ᵊᶹ 𝖛⃗·𝓭𝑨⃗ 
+        = ∫ᶹ ∇⋅𝖛⃗ 𝓭𝓥
 ```
 
 
