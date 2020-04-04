@@ -60,7 +60,7 @@ Parallelogram's diagonal with sides W⃗, 𝖵⃗
 
 ###  Vector diference 
 from W to V
-```TEXT
+```Matlab
  D⃗ = W⃗𝖵⃗ = 𝖵⃗ - W⃗ 
     = 𝐱̂( v𝓍 - W𝓍) + 𝐲̂(v𝓎 -W𝓎) + 𝐳̂(v𝓏 - W𝓏)
 ```
@@ -125,7 +125,7 @@ Vₙ = 𝖵⃗·ûₙ = V · cosθₙ
 ```
 distance V' to the Line  L'W
 
-```Ada
+```Matlab
 d' = V'- V'_w 
    = V·(1-cosθvw)('uv-'uw)
   ûₙ = O⃗N⃗ / ON
@@ -237,7 +237,12 @@ Deriving velocity gives Acceleration
 
 Deriving a vector produces vectors.
 
-
+## Partial derivative
+```Matlab
+ 𝓭 𝖗⃗          (x+∆x, y, z) 
+______ = lim  ______________
+ 𝓭x      ∆x→0      ∆x     
+```
 
 
 ### Gradient of Scalar Field
