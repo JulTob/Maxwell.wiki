@@ -101,7 +101,7 @@ from W to V
 ```Matlab
 C = |A⃗+B⃗| = √[ A² + B² - 2ABcos𝛼 ]
           = √[ A⃗² + B⃗² + 2A⃗·B⃗ ]
-𝛼 + θ = 180
+𝛼 ＋ θ = 180
 ```
 
 
@@ -126,7 +126,7 @@ Vₙ = 𝖵⃗·ûₙ = V · cosθₙ
   ûₙ = O⃗N⃗ / ON
   𝖵⃗ₙ = Vₙ ûₙ 
 ```
-distance V' to the Line  L'W
+distance 𝖵⃗ to the Line  L'W
 
 ```Matlab
 d' = V'- V'_w 
@@ -267,7 +267,7 @@ ______ = lim  ______________
 
 
 
-### Gradient of Scalar Field
+# Gradient of Scalar Field
 Dirección vector de máximo crecimiento de un campo escalar.
 ```math
  ∇U = (∂U/∂𝓍 , ∂U/∂𝓎 , ∂U/∂𝓏)
@@ -306,6 +306,9 @@ Flux(𝖛⃗) = 𝖛⃗·𝒏̂ 𝑨 = 𝖛⃗·𝑨⃗
 ```
 If 𝖛⃗ is the velocity of a fluid of uniform density, the ___flux___
  is the volume of fluid that passes through the surface.
+
+The surface 𝑨 is the boundary of the given _𝓥olume_
+
 
 #  Tm of Divergence
 ```math
