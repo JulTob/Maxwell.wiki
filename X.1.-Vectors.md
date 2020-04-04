@@ -505,9 +505,9 @@ C = ∫'F·'dL
 
 ### Gradient of Scalar Field
 Dirección vector de máximo crecimiento de un campo escalar.
-```math
+
  ∇U = (∂U/∂𝓍 , ∂U/∂𝓎 , ∂U/∂𝓏)
-```
+
 + Su módulo en cada punto nos da el valor de la derivada direccional máxima
 + Su dirección en cada punto nos indica la dirección de máxima variación de la función
 + Es perpendicular en todo punto a las superficies equiescalares delcampo
