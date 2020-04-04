@@ -275,18 +275,9 @@ Dirección vector de máximo crecimiento de un campo escalar.
 
 
 
-# Flux 
-The flux of vector-field 𝖛⃗  through 𝑨rea in direction 𝒏̂ on the surface.
-The flux out of a ʋolume is a Closed flux, out of the shape.
-```matlab 
-Flux(𝖛⃗) = 𝖛⃗·𝒏̂ 𝑨 = 𝖛⃗·𝑨⃗
-𝚿(𝖛⃗) = 𝖛⃗·𝒏̂ 𝑨 = 𝖛⃗·𝑨⃗
-𝚽(𝖛⃗) = ∫ᴬ 𝖛⃗·𝒏̂ 𝓭𝑨 = ∫ᵊᶹ 𝖛⃗·d𝑨⃗ 
-```
 
-
-###  Divergence of Vector Field
-Measure of source intensisty.   
+#  Divergence of Vector Field
+The measure of source intensity.   
 Medida de la intensidad de fuente.
 ```math
 ∇⋅𝖵⃗ = ∂v𝓍/∂𝓍 + ∂v𝓎/∂𝓎 + ∂v𝓏/∂𝓏
@@ -302,7 +293,18 @@ Medida de la intensidad de fuente.
 
 
 
-####  Tm of Divergence
+# Flux 
+The flux of vector-field 𝖛⃗  through 𝑨rea in direction 𝒏̂ on the surface.
+The flux out of a ʋolume is a Closed flux, out of the shape.
+```matlab 
+Flux(𝖛⃗) = 𝖛⃗·𝒏̂ 𝑨 = 𝖛⃗·𝑨⃗
+𝚿(𝖛⃗) = 𝖛⃗·𝒏̂ 𝑨 = 𝖛⃗·𝑨⃗
+𝚽(𝖛⃗) = ∫ᴬ 𝖛⃗·𝒏̂ 𝓭𝑨 = ∫ᵊᶹ 𝖛⃗·d𝑨⃗ 
+```
+If 𝖛⃗ is the velocity of a fluid of uniform density, the ___flux___
+ is the volume of fluid that passes through the surface.
+
+#  Tm of Divergence
 ```math
  ∰[𝓋ℴ𝓁]( ∇⋅𝖵⃗ ) 𝒹𝓋 = ∯[𝛛𝓋ℴ𝓁] 𝖵⃗⋅𝒹𝓐⃗
 
