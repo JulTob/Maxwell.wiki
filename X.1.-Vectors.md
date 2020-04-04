@@ -309,7 +309,6 @@ If 𝖛⃗ is the velocity of a fluid of uniform density, the ___flux___
 
 The surface 𝑨 is the boundary of the given _𝓥olume_
 
-
 #  Tm of Divergence
 ```math
  ∰[𝓋ℴ𝓁]( ∇⋅𝖵⃗ ) 𝒹𝓋 = ∯[𝛛𝓋ℴ𝓁] 𝖵⃗⋅𝒹𝓐⃗
@@ -322,6 +321,14 @@ The surface 𝑨 is the boundary of the given _𝓥olume_
 ```
 
 
+# Conservation of mass
+Being 𝜌 the density of a fluid, the conservation of mass tells us that:
+```Matlab
+∇⋅𝜌𝖛⃗ + 𝓭𝜌/𝓭t = 0
+```
+With 𝖛⃗  the velocity.
+The _infinitesimal volume's_ flux out is `∇⋅𝜌𝖛⃗ 𝓭𝓥`
+And the mass in the volume `𝜌𝓭𝓥`
 
 
 
