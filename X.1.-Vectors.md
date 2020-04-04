@@ -117,14 +117,15 @@ V'_w = V · cosθvw uw'
      = ( V'·W') W' / W²
 ```
 V onto ûₙ
-```TEXT
+```Ada
 Vₙ = 𝖵⃗·ûₙ = V · cosθₙ 
 
   ûₙ = O⃗N⃗ / ON
   𝖵⃗ₙ = Vₙ ûₙ 
 ```
 distance V' to the Line  L'W
-```TEXT
+
+```Ada
 d' = V'- V'_w 
    = V·(1-cosθvw)('uv-'uw)
   ûₙ = O⃗N⃗ / ON
@@ -138,7 +139,7 @@ d' = V'- V'_w
 
 
 ###  Vectorial Cross Product
-```math
+```matlab
  𝖵⃗⨯𝖶⃗ 
 ==============
 | 𝐱̂   𝐲̂   𝐳̂  |
@@ -155,7 +156,7 @@ d' = V'- V'_w
 
 
 ###  Triple Product
-```math
+```matlab
  U⃗·𝖵⃗⨯𝖶⃗ 
 ==============
 | U𝓍  U𝓎  U𝓏  |
@@ -171,9 +172,9 @@ Volumen of parallepipet
 
 
 ###  Double Cross Product
-```math
+```matlab
  (U⃗⨯𝖵⃗)⨯𝖶⃗ 
-==============
+=================
 𝖵⃗(U⃗·𝖶⃗) - U⃗(𝖵⃗·𝖶⃗)   
 
  | 𝖵⃗⨯𝖶⃗ |  = V 𝖶 sinθ
@@ -203,7 +204,7 @@ r' = A·x
 
 
 ### Scalar Field
-```math
+```matlab
  U (𝓍,𝓎,𝓏) 
 ```
 
@@ -213,7 +214,7 @@ r' = A·x
 
 
 ### Vector Field
-```math
+```matlab
  𝖵⃗ (𝓍,𝓎,𝓏) =  𝐱̂·v𝓍(𝓍,𝓎,𝓏)  + 𝐲̂·v𝓎(𝓍,𝓎,𝓏) + 𝐳̂·v𝓏(𝓍,𝓎,𝓏)
 ```     
 
@@ -223,9 +224,13 @@ r' = A·x
 
 
 
-
-
-
+# Vector Calculus
+> 𝖗⃗(t) : Position vector := (x(t),y(t),z(t))
+```Matlab
+ 𝓭 𝖗⃗(t)           𝖗⃗(t+∆t) -  𝖗⃗(t)        ⎛𝓭x   𝓭y   𝓭z ⎞
+________   = lim  _________________  =  ⎜____,____,____⎟
+   𝓭t        ∆t→0        ∆t             ⎝𝓭t   𝓭t   𝓭t ⎠
+```
 
 
 
