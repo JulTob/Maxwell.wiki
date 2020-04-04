@@ -359,9 +359,9 @@ Medida de intensidad de vortice.
 
 
 
-####  Tm of Stokes
-```math
- ∯𝓈 ∇⨯𝖵⃗ ⋅𝒹𝐒⃗ =  ∮[𝛛𝓈] 𝖵⃗⋅𝒹𝓛⃗
+#  Tm of Stokes
+```Ada
+ ∯𝓈 ∇⨯𝖵⃗ ⋅𝒹𝐒⃗ =  ∮[𝛛𝐒 ] 𝖵⃗⋅𝒹𝓛⃗
 ```
 
 
