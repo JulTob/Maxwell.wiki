@@ -227,7 +227,7 @@ r' = A·x
 # Vector Calculus
 > 𝖗⃗(t) : Position vector := (x(t),y(t),z(t))
 ```Matlab
- 𝓭 𝖗⃗(t)           𝖗⃗(t+∆t) -  𝖗⃗(t)       ⎛𝓭x   𝓭y   𝓭z ⎞
+ 𝓭𝖗⃗(t)           𝖗⃗(t+∆t) -  𝖗⃗(t)       ⎛𝓭x   𝓭y   𝓭z ⎞
 ________  = lim  _________________  =  ⎜____,____,___⎟   = v(t)
    𝓭t        ∆t→0        ∆t            ⎝𝓭t   𝓭t   𝓭t ⎠
 ```
@@ -239,10 +239,29 @@ Deriving a vector produces vectors.
 
 ## Partial derivative
 ```Matlab
- 𝓭 𝖗⃗          (x+∆x, y, z) 
+ ∂ 𝑓          (x+∆x, y, z) 
 ______ = lim  ______________
- 𝓭x      ∆x→0      ∆x     
+ ∂x      ∆x→0      ∆x     
 ```
+
+
+## Partial derivative
+```Matlab
+ 𝓭𝑓  = 𝓭x ∂𝑓/∂x + 𝓭y ∂𝑓/∂y + 𝓭z ∂𝑓/∂z
+     = 𝓭⃗ · ∇𝑓
+```
+
+### Change of 𝑓 in a small despalcement
+```Matlab
+ 𝓭𝑓  = 𝓭𝖗⃗ · ∇𝑓
+```
+> ### Change of basis
+> ```Matlab 
+> ∂𝑓     ∂𝑓  ∂x     ∂𝑓   ∂y    ∂𝑓   ∂z
+> ___ = ___·____ + ___·____ + ___·____
+> ∂x'    ∂x  ∂x'   ∂y  ∂x'     ∂z  ∂x'
+> ```
+
 
 
 ### Gradient of Scalar Field
