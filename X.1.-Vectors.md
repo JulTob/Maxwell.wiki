@@ -49,8 +49,8 @@ align="right">
 #  Vector addition 
 Parallelogram's diagonal with sides W⃗, 𝖵⃗
 ```Ada
- A⃗ = V⃗ + W⃗ = W⃗  + V⃗ = 
-    = 𝐱̂( v𝓍 + W𝓍) + 𝐲̂(v𝓎 + W𝓎) + 𝐳̂(v𝓏 + W𝓏)
+ A⃗ = V⃗ ＋ W⃗ = W⃗ ＋ V⃗ = 
+    = 𝐱̂( v𝓍 + W𝓍) ＋ 𝐲̂(v𝓎 + W𝓎) ＋ 𝐳̂(v𝓏 + W𝓏)
 ```
 
 
@@ -62,7 +62,7 @@ Parallelogram's diagonal with sides W⃗, 𝖵⃗
 from W to V
 ```Matlab
  D⃗ = W⃗𝖵⃗ = 𝖵⃗ - W⃗ 
-    = 𝐱̂( v𝓍 - W𝓍) + 𝐲̂(v𝓎 -W𝓎) + 𝐳̂(v𝓏 - W𝓏)
+    = 𝐱̂( v𝓍 - W𝓍) ＋ 𝐲̂(v𝓎 -W𝓎) ＋ 𝐳̂(v𝓏 - W𝓏)
 ```
 
 
@@ -74,7 +74,7 @@ from W to V
 ```Ada
  S⃗ = k·𝖵⃗ 
    = 𝙫̂ k·𝖵
-     = 𝐱̂(k·v𝓍) + 𝐲̂(k·v𝓎) + 𝐳̂(k·v𝓏)
+     = 𝐱̂(k·v𝓍) ＋ 𝐲̂(k·v𝓎) ＋ 𝐳̂(k·v𝓏)
 ```
 
 
@@ -82,22 +82,22 @@ from W to V
 
 
 #  Scalar Dot Product 
-```math
+```matlab
  𝖵⃗·W⃗ = V · W · cosθ
-     = v𝓍·W𝓍 + v𝓎·W𝓎 + v𝓏·W𝓏
+     = v𝓍·W𝓍 ＋ v𝓎·W𝓎 ＋ v𝓏·W𝓏
 
      cosθ = 𝖵⃗·W⃗ / VW 
 
- 0 : null or ⟂ perpendicular ⟂
+ 0: null or ⟂ perpendicular ⟂
  𝖵⃗·W⃗ = W⃗·𝖵⃗
- 𝖵⃗·(A⃗+B⃗) =  𝖵⃗·A⃗+𝖵⃗·B⃗
+ 𝖵⃗·(A⃗ ＋ B⃗) =  𝖵⃗·A⃗ ＋ 𝖵⃗·B⃗
  𝖵⃗·𝖵⃗ = 𝖵²
   
 ```
 
 
 
-### Pitagoric identity
+# Pitagoric identity
 ```Matlab
 C = |A⃗+B⃗| = √[ A² + B² - 2ABcos𝛼 ]
           = √[ A⃗² + B⃗² + 2A⃗·B⃗ ]
@@ -112,12 +112,15 @@ C = |A⃗+B⃗| = √[ A² + B² - 2ABcos𝛼 ]
 # Proyection
 V onto W
 ```Matlab
-V'_w = V · cosθvw uw'
+𝖵⃗⦤w = V · cosθvw uw'
      = (V'·uw') uw'
      = ( V'·W') W' / W²
 ```
+
+
 V onto ûₙ
-```Ada
+
+```Matlab
 Vₙ = 𝖵⃗·ûₙ = V · cosθₙ 
 
   ûₙ = O⃗N⃗ / ON
@@ -164,14 +167,14 @@ d' = V'- V'_w
 | w𝓍  w𝓎  w𝓏  |
 
  U⃗·𝖵⃗⨯𝖶⃗ = 𝖵⃗·𝖶⃗⨯U⃗ = 𝖶⃗·U⃗⨯𝖵⃗     
-Volumen of parallepipet
+Volumen of parallelepiped
  0 : Null or Coplanar or 2 parallels
 ```
 
 
 
 
-###  Double Cross Product
+#  Double Cross Product
 ```matlab
  (U⃗⨯𝖵⃗)⨯𝖶⃗ 
 =================
@@ -182,7 +185,7 @@ Volumen of parallepipet
  0 : Null or ∥ Parallel ∥
 ```
 
-## Vector Change of Basis
+# Vector Change of Basis
 To change a vector `x i + y j + z k` into a new set of axis `i', j', k'`
 ```Matlab
 i = (i·i') i' + (i·j') j' + (i·k') k'
