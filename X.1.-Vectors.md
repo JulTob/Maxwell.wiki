@@ -15,7 +15,7 @@ A directional magnitude.
 
 
 
- 𝖵⃗ =  v𝓍 𝐱̂  + v𝓎 𝐲̂ + v𝓏 𝐳̂      
+ 𝖵⃗ =  v𝓍 𝐱̂ ＋ v𝓎 𝐲̂ ＋ v𝓏 𝐳̂      
    =  (v𝓍, v𝓎, v𝓏)   
 
  𝖵 =  √ v𝓍² + v𝓎² + v𝓏²
@@ -50,7 +50,7 @@ align="right">
 Parallelogram's diagonal with sides W⃗, 𝖵⃗
 ```Ada
  A⃗ = V⃗ ＋ W⃗ = W⃗ ＋ V⃗ = 
-    = 𝐱̂( v𝓍 + W𝓍) ＋ 𝐲̂(v𝓎 + W𝓎) ＋ 𝐳̂(v𝓏 + W𝓏)
+    = 𝐱̂( v𝓍 ＋ W𝓍) + 𝐲̂(v𝓎 ＋ W𝓎) + 𝐳̂(v𝓏 ＋ W𝓏)
 ```
 
 
