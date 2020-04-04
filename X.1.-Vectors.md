@@ -231,8 +231,10 @@ r' = A·x
 ________  = lim  _________________  =  ⎜____,____,___⎟   = v(t)
    𝓭t        ∆t→0        ∆t            ⎝𝓭t   𝓭t   𝓭t ⎠
 ```
-
-
+Deriving position gives Velocity.     
+Deriving velocity gives Acceleration
+> a⃗ = 𝓭v⃗/𝓭t = 𝓭𝓭𝖗⃗/𝓭t𝓭t
+Deriving a vector produces vectors.
 
 ### Gradient of Scalar Field
 Dirección vector de máximo crecimiento de un campo escalar.
