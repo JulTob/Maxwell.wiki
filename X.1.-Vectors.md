@@ -227,7 +227,7 @@ r' = A·x
 # Vector Calculus
 > 𝖗⃗(t) : Position vector := (x(t),y(t),z(t))
 ```Matlab
- 𝓭𝖗⃗(t)           𝖗⃗(t+∆t) -  𝖗⃗(t)       ⎛𝓭x   𝓭y   𝓭z ⎞
+ 𝓭𝖗⃗(t)           𝖗⃗(t+∆t) -  𝖗⃗(t)        ⎛𝓭x   𝓭y   𝓭z ⎞
 ________  = lim  _________________  =  ⎜____,____,___⎟   = v(t)
    𝓭t        ∆t→0        ∆t            ⎝𝓭t   𝓭t   𝓭t ⎠
 ```
@@ -275,11 +275,18 @@ Dirección vector de máximo crecimiento de un campo escalar.
 
 
 
-
-
+# Flux 
+The flux of vector-field 𝖛⃗  through 𝑨rea in direction 𝒏̂ on the surface.
+The flux out of a ʋolume is a Closed flux, out of the shape.
+```matlab 
+Flux(𝖛⃗) = 𝖛⃗·𝒏̂ 𝑨 = 𝖛⃗·𝑨⃗
+𝚿(𝖛⃗) = 𝖛⃗·𝒏̂ 𝑨 = 𝖛⃗·𝑨⃗
+𝚽(𝖛⃗) = ∫ᴬ 𝖛⃗·𝒏̂ 𝓭𝑨 = ∫ᵊᶹ 𝖛⃗·d𝑨⃗ 
+```
 
 
 ###  Divergence of Vector Field
+Measure of source intensisty.   
 Medida de la intensidad de fuente.
 ```math
 ∇⋅𝖵⃗ = ∂v𝓍/∂𝓍 + ∂v𝓎/∂𝓎 + ∂v𝓏/∂𝓏
