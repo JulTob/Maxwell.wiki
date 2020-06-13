@@ -1,7 +1,7 @@
 # Campos estáticos 
 Los campos **estáticos** son **_independientes_**
 ```Python 
-𝛁⋅D = q_v
+𝛁⋅D = qᵥ
 
 𝛁×E = 0
 
