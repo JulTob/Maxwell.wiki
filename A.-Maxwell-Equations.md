@@ -56,3 +56,9 @@ q_v(r',t) = q_0 cos(wt)
 ∇·E' = q_v / ε
 ∇·H' = 0
 ```
+
+
+# Lightspeed FOrmula
+```python
+∇⨯H' = µJ' + ∂ₜE' /c²
+```
