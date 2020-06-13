@@ -29,7 +29,7 @@ Los campos **estáticos** son **_independientes_**
 𝛁⨯ℍ⃗ = 𝕁⃗ + 𝔻⃗˙ 
     = 𝕁⃗ + ∂ₜ𝔻⃗
 
-𝕛⃗ = σ 𝔼⃗)  
+𝕛⃗ = σ 𝔼⃗ 
 ```
 
 ### Potencial 
