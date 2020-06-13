@@ -16,7 +16,7 @@ Los campos **estáticos** son **_independientes_**
 
 ♻️ Los campos son interdependientes. Se producen entre ellos.  
 
-```unicode
+```python
 𝛁·𝔼⃗ = qᵥ /𝛆₀  
    𝛁·𝔻⃗ = qᵥ
 
